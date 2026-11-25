@@ -2,7 +2,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-  // Flag active scrolling so hover effects do not fire (and freeze mid-way) while cards slide under a still cursor.
   (() => {
     let t;
     window.addEventListener("scroll", () => {
