@@ -4,59 +4,307 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SPCMP -- Samayuktam</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/images/favicon-192.png">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/film.css">
 <link rel="stylesheet" href="css/festive.css">
 <link rel="stylesheet" href="css/divergence.css">
 <link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/nav.css">
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="js/terminal.js" defer></script>
 <script src="js/main.js" defer></script>
+<script src="js/showcase.js" defer></script>
+<script src="js/why.js" defer></script>
 <script src="js/film.js" defer></script>
 <script src="js/lightbox.js" defer></script>
 <script src="js/divergence.js" defer></script>
-<script src="js/speeddata.js" defer></script>
-<script src="js/bench.js" defer></script>
+<noscript><style>.billion .tl{opacity:1;transform:none}.race .lane__bar{width:var(--w)}</style></noscript>
+<script src="js/nav.js" defer></script>
 </head>
 <body>
 <div class="grain"></div>
 <div class="cursor-dot"></div>
 
-<nav class="site-nav">
+<nav class="site-nav" id="site-nav" aria-label="Main">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
   <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home">
     <img src="assets/images/page_logo.png" alt="Samayuktam logo">
+    <span class="brand__rule" aria-hidden="true"></span>
     <span class="serif" style="font-weight:600;">Samayuktam</span>
   </a>
-  <div class="links">
-    <a href="index.html#proof">The Problem</a>
-    <a href="journey.html">Journey</a>
-    <a href="specs.html">Specs</a>
-    <a href="spcmp.html" class="active">SPCMP</a>
-    <a href="integrity.html">Integrity</a>
-    <a href="divergence.html">Divergence</a>
-    <a href="model-drift.html">Model Drift</a>
-    <a href="pilot.html">Pilot</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html#proof">The Problem</a></li>
+      <li><a class="nav-link is-current" href="spcmp.html" aria-current="page">SPCMP</a></li>
+      <li><a class="nav-link" href="specs.html#cagm">CAGM</a></li>
+      <li class="nav-item nav-item--mega">
+        <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mega">Explore<svg class="nico nav-chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button>
+        <div class="mega" id="mega" role="region" aria-label="Explore Samayuktam">
+          <svg class="mega__waves" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 290 C 140 170, 290 360, 450 250 S 700 120, 800 180"/><path d="M0 301 C 140 184, 290 367, 450 261 S 700 136, 800 191"/><path d="M0 312 C 140 198, 290 374, 450 272 S 700 152, 800 202"/><path d="M0 323 C 140 212, 290 381, 450 283 S 700 168, 800 213"/><path d="M0 334 C 140 226, 290 388, 450 294 S 700 184, 800 224"/><path d="M0 345 C 140 240, 290 395, 450 305 S 700 200, 800 235"/><path d="M0 356 C 140 254, 290 402, 450 316 S 700 216, 800 246"/><path d="M0 367 C 140 268, 290 409, 450 327 S 700 232, 800 257"/><path d="M0 378 C 140 282, 290 416, 450 338 S 700 248, 800 268"/></svg>
+          <div class="mega__inner">
+            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>One obsession with determinism, followed through sorting, storage, and search.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html" aria-current="page"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>Why float32</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-validation.html#reports"><span>Tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li><a class="nav-link" href="pilot.html">Pilot</a></li>
+    </ul>
   </div>
 </nav>
 
 <main>
-  <section class="page-hero">
+  <section class="fw-hero" id="top">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="t-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol><symbol id="t-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol><symbol id="t-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol><symbol id="t-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol><symbol id="t-pulse" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></symbol><symbol id="t-shrink" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol><symbol id="t-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol><symbol id="t-doc" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="t-net" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98"/><path d="M15.41 6.51l-6.82 3.98"/></symbol></defs></svg>
+    <div class="fw-hero__copy">
+      <div class="fw-eyebrow"><span>Framework</span><i></i></div>
+      <h1 class="fw-title" aria-label="SPCMP"><span style="--i:0">S</span><span style="--i:1">P</span><span style="--i:2">C</span><span style="--i:3">M</span><span style="--i:4">P</span></h1>
+      <p class="fw-lede">Your float32 data gets sorted, compressed and sealed in one pass. The file carries a canonical form, a record that restores your original order byte for byte, and a Merkle commitment anyone can check.</p>
+      <p class="fw-tag">Compression with logical integrity built in.</p>
+      <a class="fw-learn" href="#why"><span class="fw-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg></span>Learn more<svg class="nico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="fw-art">
+      <svg viewBox="0 0 560 450" role="img" aria-label="Diagram: float32 data goes into SPCMP, which produces a sealed, verifiable file">
+        <defs>
+          <linearGradient id="fw-core" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2b04a" stop-opacity=".9"/><stop offset=".55" stop-color="#C5A059" stop-opacity=".28"/><stop offset="1" stop-color="#C5A059" stop-opacity=".06"/></linearGradient>
+          <linearGradient id="fw-orb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a" stop-opacity=".7"/><stop offset=".6" stop-color="#C5A059" stop-opacity=".1"/><stop offset="1" stop-color="#ddbb7a" stop-opacity=".5"/></linearGradient>
+        </defs>
+        <g transform="rotate(-16 280 225)"><g class="fw-orbit"><ellipse cx="280" cy="225" rx="270" ry="165"/><circle cx="550" cy="225" r="3" fill="#ffe3a6"/><circle cx="10" cy="225" r="2.2" fill="#ddbb7a"/></g></g>
+        <circle class="fw-spark" cx="60" cy="70" r="1.6" style="animation-delay:-0.4s"/><circle class="fw-spark" cx="470" cy="48" r="1.4" style="animation-delay:-1.4s"/><circle class="fw-spark" cx="500" cy="150" r="1.8" style="animation-delay:-2.2s"/><circle class="fw-spark" cx="40" cy="250" r="1.3" style="animation-delay:-0.9s"/><circle class="fw-spark" cx="520" cy="300" r="1.5" style="animation-delay:-2.8s"/><circle class="fw-spark" cx="90" cy="390" r="1.7" style="animation-delay:-1.9s"/><circle class="fw-spark" cx="430" cy="410" r="1.3" style="animation-delay:-0.2s"/><circle class="fw-spark" cx="300" cy="10" r="1.2" style="animation-delay:-2.5s"/><circle class="fw-spark" cx="190" cy="420" r="1.4" style="animation-delay:-1.1s"/>
+        <g class="fw-in fw-in--3"><g class="fw-fl fw-fl--3"><path class="fw-layer" d="M280 288 L430 348 L280 408 L130 348 Z"/><g transform="translate(256 324)"><svg width="48" height="48" viewBox="0 0 24 24" class="fw-shield"><use href="#i-shield"/></svg></g></g></g>
+        <g class="fw-in fw-in--2"><g class="fw-fl fw-fl--2"><path class="fw-layer fw-layer--core" d="M280 160 L430 220 L280 280 L130 220 Z"/><text class="fw-label fw-label--core" x="280" y="230">SPCMP</text></g></g>
+        <g class="fw-in fw-in--1"><g class="fw-fl"><path class="fw-layer" d="M280 32 L430 92 L280 152 L130 92 Z"/><text class="fw-label" x="280" y="102">float32</text></g></g>
+        <g><line class="fw-line" x1="280" y1="124" x2="280" y2="178"/><path class="fw-line" d="M274 171 L280 179 L286 171"/><circle class="fw-pkt" cx="280" cy="122" r="3"/><circle class="fw-pkt fw-pkt--b" cx="280" cy="122" r="3"/></g>
+        <g><line class="fw-line" x1="280" y1="252" x2="280" y2="306"/><path class="fw-line" d="M274 299 L280 307 L286 299"/><circle class="fw-pkt fw-pkt--c" cx="280" cy="250" r="3"/><circle class="fw-pkt fw-pkt--d" cx="280" cy="250" r="3"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="fw-tiles" aria-label="SPCMP sections">
+    <nav class="tiles">
+      <a class="tile tile--primary" style="--i:0" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-cpu"/></svg><span class="tile__txt"><b>Request SPCMP</b><em>Compress • Seal • Verify</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:1" href="pilot.html#tiers"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-layers"/></svg><span class="tile__txt"><b>Pilot Tiers</b><em>Explore deployment tiers</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:2" href="integrity.html"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="tile__txt"><b>Three Layers of Integrity</b><em>What each layer stops</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:3" href="#why"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-bulb"/></svg><span class="tile__txt"><b>Why You Need It</b><em>Tamper cases, real risks</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:4" href="#billion"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-db"/></svg><span class="tile__txt"><b>1 Billion Floats</b><em>Sealed in 26.6 s</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:5" href="#why-float32"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-pulse"/></svg><span class="tile__txt"><b>Why float32?</b><em>Why the format is float32</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:6" href="spcmp-compression.html"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-shrink"/></svg><span class="tile__txt"><b>Compression</b><em>Measured, losses included</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:7" href="spcmp-speed.html"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-zap"/></svg><span class="tile__txt"><b>Speed</b><em>From 1,000 to 100M floats</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:8" href="spcmp-validation.html"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-doc"/></svg><span class="tile__txt"><b>Tests &amp; Reports</b><em>256 checks, 0 failed</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" style="--i:9" href="divergence.html"><svg class="tile__ico" aria-hidden="true" focusable="false"><use href="#t-net"/></svg><span class="tile__txt"><b>Divergence Record</b><em>Track the unseen</em></span><span class="tile__go" aria-hidden="true"><svg class="nico"><use href="#i-arrow"/></svg></span></a>
+    </nav>
+  </section>
+
+  <section id="why">
     <div class="section-head reveal-text">
-      <h1>SPCMP</h1>
-      <p>Your float32 data gets compressed. SPCMP also gives it a canonical form, a reversible record, and a Merkle commitment.</p>
-      <p style="margin-top:10px;color:var(--gold);">Compression with logical integrity built in.</p>
+      <h2>Why SPCMP?</h2>
+      <p>Data integrity should survive the transformations that data pipelines depend on.</p>
     </div>
-    <div class="cta-row">
-      <a href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request" class="btn btn-solid">Request SPCMP</a>
-      <a href="pilot.html#tiers" class="btn">Pilot tiers &rarr;</a>
-      <a href="integrity.html" class="btn">Three layers of integrity &rarr;</a>
-      <a href="#why-float32" class="btn">Why float32? &darr;</a>
-      <a href="#scale" class="btn">Watch it scale &darr;</a>
-      <a href="#simulation" class="btn">Speed simulation &darr;</a>
-      <a href="divergence.html" class="btn">Divergence record &rarr;</a>
+    <div class="spec reveal-text">
+      <div class="spec__row"><span class="spec__label">The gap</span><p>Numerical data is routinely converted, reordered, serialized, compressed and moved between storage and compute systems. Deterministic representation and integrity verification are usually handled as separate concerns, with separate outputs and separate assumptions. Today you sort, compress and checksum float32 data in three passes, and nothing links the three results.</p></div>
+      <div class="spec__row"><span class="spec__label">The answer</span><p>SPCMP gives float32 data one canonical form, commits to its order, and seals the result in a single pass, so one command can check all of it. Combined with a trusted artifact commitment, a system can detect unauthorized changes without relying on the storage provider or the processing system to say the data is intact. It is not another checksum or compression format. It is a verifiable foundation for handling numerical data across storage, transfer and computation.</p></div>
     </div>
+    <p class="why__line reveal-text">Canonicalize the representation. Bind the artifact. Verify what you receive.</p>
+
+    <h3 class="spec__sub reveal-text">Three problems it is built around</h3>
+    <ul class="spec__list reveal-text">
+      <li><b>Representation ambiguity.</b> Different bit patterns can stand for the same value. -0.0 and +0.0 differ in bytes, and NaNs carry different payloads. SPCMP collapses -0.0 to +0.0 and every NaN to one quiet NaN. Everything else is restored bit for bit.</li>
+      <li><b>Silent modification.</b> A stored tensor, serialized artifact or transferred chunk can change without notice. The seal covers the canonical values, their order, the permutation, the metadata and a Merkle root, and verification fails closed.</li>
+      <li><b>Transformation provenance.</b> A valid float32 file does not prove which database made it or that the conversion was correct. SPCMP seals the artifact. Tying the source, the conversion procedure and the output together is a wider pipeline job, covered in the database case below.</li>
+    </ul>
+
+    <div class="fit reveal-text" data-fit-root>
+      <h3 class="spec__sub">Pick your situation</h3>
+      <p class="fit__q">What are you trying to protect? Choose the one closest to your case and read what SPCMP does for it, and where it does not.</p>
+      <div class="fit__list" role="group" aria-label="Choose your situation">
+        <button type="button" class="fit__chip" id="fit-chip-storage" data-fit="storage" aria-pressed="false" aria-controls="fit-storage">I store or archive float32 data</button>
+        <button type="button" class="fit__chip" id="fit-chip-ml" data-fit="ml" aria-pressed="false" aria-controls="fit-ml">I ship models or tensors across teams</button>
+        <button type="button" class="fit__chip" id="fit-chip-hardware" data-fit="hardware" aria-pressed="false" aria-controls="fit-hardware">I run one job on different hardware</button>
+        <button type="button" class="fit__chip" id="fit-chip-audit" data-fit="audit" aria-pressed="false" aria-controls="fit-audit">I need an audit trail for numbers</button>
+        <button type="button" class="fit__chip" id="fit-chip-sensor" data-fit="sensor" aria-pressed="false" aria-controls="fit-sensor">I archive sensor or simulation output</button>
+        <button type="button" class="fit__chip" id="fit-chip-database" data-fit="database" aria-pressed="false" aria-controls="fit-database">I move a database as float32</button>
+        <button type="button" class="fit__chip" id="fit-chip-stranger" data-fit="stranger" aria-pressed="false" aria-controls="fit-stranger">I hand files to people who do not trust me</button>
+        <button type="button" class="fit__chip" id="fit-chip-smallest" data-fit="smallest" aria-pressed="false" aria-controls="fit-smallest">I only want the smallest file</button>
+      </div>
+      <article class="fit__panel glass" id="fit-storage" data-level="strong" aria-labelledby="fit-chip-storage">
+        <div class="fit__top"><span class="pillar__tag">Cloud storage and data integrity</span><span class="fit__badge fit__badge--strong">Strongest fit</span></div>
+        <h3 class="serif">A stored file should not be believed on the provider's word.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>Tensors, serialized artifacts and data chunks sit in storage for months or years. A copy can be edited, truncated or rot, and the only assurance that it is unchanged is the storage system saying so.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>Seal the file when it is written. Every later read runs <code>verify</code> against the sealed commitment, and a changed value, a swapped position or a cut-short file fails closed instead of passing quietly.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>Integrity you can check yourself, without trusting the party that holds the file.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">gzip, xz and zstd also catch random corruption. On 2,000 random bit flips every format I tested let 0 through, SPCMP included. The edge is canonical form, order commitment and one-command verification.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="integrity.html#tested">Integrity campaigns</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Storage%20and%20archive%20integrity">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-ml" data-level="good" aria-labelledby="fit-chip-ml">
+        <div class="fit__top"><span class="pillar__tag">ML pipelines and model supply chains</span><span class="fit__badge fit__badge--good">Good fit, alongside your signing</span></div>
+        <h3 class="serif">Canonicalize the tensor before it leaves the building.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>Weights and intermediate tensors cross team and vendor boundaries. One value is edited, or the values come back in a different order. A byte checksum only says the bytes differ.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>SPCMP gives the data a canonical form and commits to the original order separately, so you can ask two questions: is this the same data, and is it in the same order.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>Detect changes to the artifact and cut representation mismatches between systems.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">It complements model signatures, dataset provenance and deterministic computation. It does not replace them, and it shows that data changed, not who changed it. That is the job of the signature layer.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="integrity.html">Three layers of integrity</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Model%20and%20tensor%20distribution">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-hardware" data-level="mid" aria-labelledby="fit-chip-hardware">
+        <div class="fit__top"><span class="pillar__tag">Distributed compute and mixed infrastructure</span><span class="fit__badge fit__badge--mid">Partial fit</span></div>
+        <h3 class="serif">Two machines should agree. Prove it instead of eyeballing it.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>Different processors and software stacks can return different bit patterns even when outputs are numerically close. Comparing raw outputs hides that, or flags noise.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>A defined canonical form fixes what gets compared, and you compare Merkle roots. In the cross-hardware report, four platforms gave an identical root and hash.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>Less ambiguity when artifacts move between CPU, GPU and other environments.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">Canonicalization does not make different hardware compute the same thing. The first cross-hardware report is from an earlier build (v1). v3 has since been run on an Intel laptop, an Intel Xeon and an AMD EPYC, with identical roots and artifact bytes on seven fixtures.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="divergence.html">Divergence record</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Cross-hardware%20agreement">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-audit" data-level="good" aria-labelledby="fit-chip-audit">
+        <div class="fit__top"><span class="pillar__tag">Financial and scientific pipelines</span><span class="fit__badge fit__badge--good">Good fit, with extra records</span></div>
+        <h3 class="serif">A number used in an analysis should be reproducible later.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>Numerical datasets are transformed, moved between systems and used in calculations that someone may have to defend months afterwards.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>Give the specific numerical artifact one reproducible representation and an integrity check, so an auditor can confirm the file in front of them is the file that was used.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>A checkable record of exactly which numbers went into an analysis.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">Who produced the file, when and under which procedure needs additional records. Float32 conversion loses precision, and sealing the result does not recover or justify the original values.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="integrity.html#story">Pipeline on the Integrity page</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Audit%20trail%20for%20numerical%20data">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-sensor" data-level="good" aria-labelledby="fit-chip-sensor">
+        <div class="fit__top"><span class="pillar__tag">Industrial, simulation and digital-twin systems</span><span class="fit__badge fit__badge--good">Good fit, needs system validation</span></div>
+        <h3 class="serif">A reading changed after the fact should fail verification.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>Sensor logs and simulation output are stored, then exchanged among different tools and machines. Nothing in a plain file shows that a value was altered along the way.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>Seal the file at write time. Every later read can verify it, and an altered value makes verification fail.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>Unexpected changes in archived or transferred numerical artifacts become detectable.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">If the logger writes a wrong value, SPCMP seals the wrong value. Safety-critical deployments need additional system-level validation.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="spcmp-validation.html">Tests and reports</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Sensor%20and%20simulation%20archives">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-database" data-level="early" aria-labelledby="fit-chip-database">
+        <div class="fit__top"><span class="pillar__tag">Database to tensor pipelines</span><span class="fit__badge fit__badge--early">Early direction</span></div>
+        <h3 class="serif">A valid float32 file does not prove where it came from.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>A float32 artifact does not show which database produced it, or whether the conversion was done correctly. Encoding a database as float32 hides its layout from a casual look, which is obscurity, not security.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>SPCMP is the proof layer after the obscurity: the sealed file shows any change to the values or their order. The larger path is binding the source digest, the conversion specification, the output digest and the metadata into one signed manifest, with SPCMP as one part of it.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>A foundation for a verifiable database to tensor pipeline.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">That wider binding is a direction, not something SPCMP does alone today. Anyone who learns your layout can read and edit the numbers, encryption is a separate step, and float32 conversion can lose precision.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="integrity.html#story">Where it sits in the pipeline</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Database%20to%20float32%20pipeline">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-stranger" data-level="strong" aria-labelledby="fit-chip-stranger">
+        <div class="fit__top"><span class="pillar__tag">Third party verification</span><span class="fit__badge fit__badge--strong">Strong fit, with a signature</span></div>
+        <h3 class="serif">Give the receiver one command and nothing to take on faith.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>The recipient has no reason to trust your word, your storage or your pipeline, and a bare checksum proves little to them.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>They run <code>verify</code> and get the order, the permutation, the canonical float rules, the metadata and the Merkle root checked. Add a signature and the same run also checks the exact bytes against your key.</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>The receiver confirms the artifact on their own machine.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">A validly signed old file still verifies, and an authorised signer can sign bad data. Release tracking and key policy are the receiving organisation's job.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="integrity.html#tested">What was tested</a></span><a class="fit__cta" href="mailto:swapnopam@samayuktam.com?subject=SPCMP%20Pilot%20Request%3A%20Handing%20files%20to%20a%20third%20party">Request SPCMP for this</a></div>
+      </article>
+      <article class="fit__panel glass" id="fit-smallest" data-level="no" aria-labelledby="fit-chip-smallest">
+        <div class="fit__top"><span class="pillar__tag">Honest answer</span><span class="fit__badge fit__badge--no">Probably not SPCMP</span></div>
+        <h3 class="serif">If size is the only goal, use something else.</h3>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__label">The problem</span><p>You have no need to prove later that nothing changed, and you care about bytes on disk more than anything else.</p></div>
+          <div class="spec__row"><span class="spec__label">What SPCMP does</span><p>SPCMP is smallest on 2 of 10 test datasets. Byte-shuffle plus zstd -19 is 5.4% smaller than SPCMP on the 260M float test, and on wide-exponent data the SPCMP file grows (0.955&times;).</p></div>
+          <div class="spec__row"><span class="spec__label">What you get</span><p>You save the effort of adopting a format you do not need.</p></div>
+          <div class="spec__row"><span class="spec__label">Where it stops</span><p class="fit__limit">Below about one million values the fixed cost also makes a plain sort faster. Your data must be float32.</p></div>
+        </div>
+        <div class="fit__foot"><span class="fit__ev">Evidence: <a href="spcmp-compression.html">Compression, losses included</a></span><a class="fit__cta fit__cta--quiet" href="spcmp-compression.html">See the compression numbers</a></div>
+      </article>
+      <p class="bench-note fit__note">These are application areas, not claims that every use case is already implemented or validated. Each panel states where SPCMP stops.</p>
+    </div>
+
+    <div class="pillars reveal-image" data-showcase>
+      <article class="pillar glass">
+        <div class="pillar__tag">Speed</div>
+        <div class="pillar__big" data-count="26.6" data-dec="1" data-suffix=" s">26.6 s</div>
+        <div class="pillar__unit">1,000,000,000 floats, file to file</div>
+        <h3 class="serif">One pass, not three.</h3>
+        <p>4.00 GB in, sorted, compressed, order record and Merkle root written, in 26.6 s. The original comes back in 24.9 s.</p>
+        <p class="pillar__loss"><b>Where it loses:</b> below about 1M elements the fixed cost makes a plain sort faster. Single run, WSL2, Windows-mounted disk.</p>
+      </article>
+      <article class="pillar glass">
+        <div class="pillar__tag">Size</div>
+        <div class="pillar__big" data-count="1.136" data-dec="3" data-suffix="&times;">1.136&times;</div>
+        <div class="pillar__unit">260M random floats (&plusmn;1e6), input / output</div>
+        <h3 class="serif">Smaller than zstd -19, and 8&times; faster.</h3>
+        <p>zstd -19 gets 1.086&times;, gzip 1.084&times;, bzip2 1.074&times;, xz 1.126&times;. SPCMP is 4.4% smaller than zstd -19 and also keeps the order record and the Merkle root.</p>
+        <p class="pillar__loss"><b>Where it loses:</b> byte-shuffle + zstd -19 is 5.4% smaller (1.201&times;) and byte-shuffle + xz 4.9% smaller. SPCMP is smallest on 2 of 10 test datasets. On wide-exponent data the file grows (0.955&times;).</p>
+      </article>
+      <article class="pillar glass">
+        <div class="pillar__tag">Trust</div>
+        <div class="pillar__big" data-count="9.7" data-dec="1" data-suffix=" s">9.7 s</div>
+        <div class="pillar__unit">verify 1,000,000,000 floats</div>
+        <h3 class="serif">Every layer checkable.</h3>
+        <p>One command checks the order, the permutation, the canonical float rules, the metadata and the Merkle root. A signature is an optional second layer. At 10M floats the full verify runs 2.52&times; faster than openssl + sha256 + zstd -d + hash, on a file 5.0% smaller. Single run.</p>
+        <p class="pillar__loss"><b>Where it is only equal:</b> gzip, xz and zstd also reject all of 2,000 random bit flips. The edge is canonical form, order commitment and one-command verification, not corruption detection.</p>
+      </article>
+    </div>
+
+  <div class="tamper glass reveal-image" id="tamper">
+    <div class="tamper__head">
+      <div><div class="pillar__tag">Illustration</div><h3 class="serif">Change one value. Watch the seal break.</h3></div>
+      <div class="tamper__btns">
+        <button type="button" class="sim__go" data-act="verify" hidden>&#9654; Verify</button>
+        <button type="button" class="sim__go" data-act="tamper" hidden>Tamper with a block</button>
+        <button type="button" class="sim__go" data-act="reset" hidden>Reset</button>
+      </div>
+    </div>
+    <div class="tamper__strip" role="group" aria-label="16 blocks of a sealed file"><button type="button" class="tamper__cell" data-n="01" aria-label="Block 1"></button><button type="button" class="tamper__cell" data-n="02" aria-label="Block 2"></button><button type="button" class="tamper__cell" data-n="03" aria-label="Block 3"></button><button type="button" class="tamper__cell" data-n="04" aria-label="Block 4"></button><button type="button" class="tamper__cell" data-n="05" aria-label="Block 5"></button><button type="button" class="tamper__cell" data-n="06" aria-label="Block 6"></button><button type="button" class="tamper__cell" data-n="07" aria-label="Block 7"></button><button type="button" class="tamper__cell" data-n="08" aria-label="Block 8"></button><button type="button" class="tamper__cell" data-n="09" aria-label="Block 9"></button><button type="button" class="tamper__cell" data-n="10" aria-label="Block 10"></button><button type="button" class="tamper__cell" data-n="11" aria-label="Block 11"></button><button type="button" class="tamper__cell" data-n="12" aria-label="Block 12"></button><button type="button" class="tamper__cell" data-n="13" aria-label="Block 13"></button><button type="button" class="tamper__cell" data-n="14" aria-label="Block 14"></button><button type="button" class="tamper__cell" data-n="15" aria-label="Block 15"></button><button type="button" class="tamper__cell" data-n="16" aria-label="Block 16"></button></div>
+    <div class="tamper__roots"><span>sealed root</span><b data-sealed>needs JavaScript</b><span>computed root</span><b data-calc>needs JavaScript</b></div>
+    <div class="tamper__verdict" data-verdict aria-live="polite">sealed, not yet verified</div>
+    <p class="tamper__note" data-note></p>
+    <p class="bench-note" style="margin-top:14px;">This runs real SHA-256 in your browser on 16 toy blocks of 6 numbers each and rebuilds a Merkle root, the same idea SPCMP applies to blocks of 65,536 elements. It is an illustration. It is not a recorded run and not the SPCMP file format.</p>
+  </div>
+
+    <div class="reveal-text" style="margin-top:34px;" id="cases-tested">
+      <h3 class="spec__sub">Tamper cases I tested</h3>
+      <div class="ledger-wrap">
+        <table class="ledger">
+          <tr><th>What happens to the file</th><th>What I ran</th><th>Result</th></tr>
+          <tr><td>A value is changed</td><td>SPCMP test file</td><td class="verdict verdict--yes">Rejected</td></tr>
+          <tr><td>Two positions are swapped</td><td>SPCMP test file</td><td class="verdict verdict--yes">Rejected</td></tr>
+          <tr><td>One random bit is flipped</td><td>v3 build, 4,800 flips on two files</td><td class="verdict verdict--yes">4,777 rejected; the other 23 decoded to identical content</td></tr>
+          <tr><td>A hostile or malformed file is handed to the reader</td><td>65 hostile-input checks, v3 reference build</td><td class="verdict verdict--yes">65 passed, 0 failed</td></tr>
+          <tr><td>The file is forged and its commitment recomputed</td><td>Layer 1 alone passes it; Layer 2 checks the signature</td><td class="verdict verdict--mid">Caught by the signature only</td></tr>
+          <tr><td>Wrong public key, missing manifest, altered signature</td><td>Authenticated Verification campaign</td><td class="verdict verdict--yes">Rejected</td></tr>
+          <tr><td>An older, validly signed file is replayed</td><td>The verifier cannot tell</td><td class="verdict verdict--no">Not caught</td></tr>
+          <tr><td>An authorised signer signs bad data</td><td>Nothing in the file can tell</td><td class="verdict verdict--no">Not caught</td></tr>
+        </table>
+      </div>
+      <p class="bench-note" style="margin-top:14px;">The full campaigns are on the <a href="integrity.html#tested" style="color:var(--gold);">Integrity page</a>. The two &ldquo;not caught&rdquo; rows are real limits: replay tracking and key policy belong to the receiving organisation.</p>
+    </div>
+    <div class="spec reveal-text" style="margin-top:22px;">
+      <div class="spec__row"><span class="spec__label">Use it when</span><p>You sort or de-duplicate large float32 sets and need to prove later that nothing changed: model weights, sensor logs, simulation output, audit trails. You need the original order back, exactly.</p></div>
+      <div class="spec__row"><span class="spec__label">Do not use it when</span><p>You have fewer than about a million values, you only want the smallest possible file (shuffle + zstd or xz wins on most datasets), or your data is not float32.</p></div>
+    </div>
+  </section>
+
+  <section id="billion">
+    <div class="section-head reveal-text">
+      <h2>One billion floats</h2>
+      <p>Generated, sealed, signed, verified, restored, compared. One laptop, one run each, nothing edited.</p>
+    </div>
+    <div class="stat-strip stat-strip--5 reveal-image" data-showcase>
+      <div><b data-count="1000000000" data-dec="0">1,000,000,000</b><span>float32 values, 4.00 GB</span></div>
+      <div><b data-count="26.6" data-dec="1" data-suffix=" s">26.6 s</b><span>sort + compress + seal, wall</span></div>
+      <div><b data-count="3496869204" data-dec="0">3,496,869,204</b><span>bytes out (1.144&times; smaller)</span></div>
+      <div><b data-count="9.7" data-dec="1" data-suffix=" s">9.7 s</b><span>verify, 15,259 blocks</span></div>
+      <div><b data-count="24.9" data-dec="1" data-suffix=" s">24.9 s</b><span>restore, then cmp: identical</span></div>
+    </div>
+    <div class="terminal glass reveal-image billion" data-showcase>
+      <div class="terminal-bar"><span class="terminal-title">1,000,000,000 float32 &middot; recorded run</span></div>
+      <pre class="terminal-body"><span class="tl" style="--i:0"><span class="term-dim">$ </span><span class="term-cmd">./spcmp sort floats_1bil.bin --verbose</span></span><span class="tl" style="--i:1">[SORT] slices=5 total=21.302s out=3496869204 bytes ratio=0.8742</span><span class="tl" style="--i:2">real    0m26.597s</span><span class="tl" style="--i:3"><span class="term-dim">$ </span><span class="term-cmd">./verify floats_1bil.sorted.pcmp --info</span></span><span class="tl" style="--i:4">version 3   n 1000000000   blocks 15259 x 65,536   merkle_match <span class="term-ok">True</span></span><span class="tl" style="--i:5">real    0m9.704s</span><span class="tl" style="--i:6"><span class="term-dim">$ </span><span class="term-cmd">./verify_v2 floats_1bil.sorted.pcmp --public-key pub.pem --expected-key-id testkey</span></span><span class="tl" style="--i:7">Signature <span class="term-ok">PASS</span>   Exact-byte SHA-256 <span class="term-ok">PASS</span>   SPCMP logical verification <span class="term-ok">PASS</span></span><span class="tl" style="--i:8">Combined result: <span class="term-ok">ACCEPT</span>        real    0m12.421s</span><span class="tl" style="--i:9"><span class="term-dim">$ </span><span class="term-cmd">./spcmp unsort floats_1bil</span></span><span class="tl" style="--i:10">[UNSORT] Completed: file created: floats_1bil.unsorted.bin        real    0m24.884s</span><span class="tl" style="--i:11"><span class="term-dim">$ </span><span class="term-cmd">cmp floats_1bil.bin floats_1bil.unsorted.bin</span></span><span class="tl" style="--i:12"><span class="term-ok">(no output: byte-identical)</span>        real    5m34.218s</span></pre>
+    </div>
+    <p class="bench-note reveal-text" style="margin-top:14px;">Intel Core i5-12450HX, 12 threads, 16 GB RAM, WSL2, every other application closed. Files on a Windows-mounted disk (<code>/mnt/c</code>), which is slow storage. One run per step. Data: 1,000,000,000 float32 values drawn uniformly from -1,000 to +1,000 with numpy, signed zero removed. This recorded file was drawn before the generator was seeded, so its exact bytes cannot be regenerated. <a href="assets/test_scripts/gen_floats_1bil.py" style="color:var(--gold);">gen_floats_1bil.py</a> is the seeded generator (seed 1000000000) for anyone repeating the run; a seeded file is a different file, so its output size will differ slightly. The signing key is a test key. Signing time is not shown because the signer waited for me to type the passphrase. I did not run zstd, xz or any other tool on this 1B file, so there is no 1B comparison here; the measured comparison is the 260M table on the <a href="spcmp-compression.html#compression" style="color:var(--gold);">Compression page</a>. The <code>cmp</code> time is the same run on the same Windows-mounted disk, one run, not cache-controlled. It reads two 4 GB files through a slow mount, so it describes that disk, not <code>cmp</code> itself, and <code>cmp</code> checks equality only, not tampering.</p>
   </section>
 
   <section id="spcmp">
@@ -71,9 +319,9 @@
       <div class="spec__row"><span class="spec__label">The Solution</span><p>SPCMP gives a float32 dataset a canonical form, a reversible record of its original order, and a built-in commitment to its content. Same content, same canonical form. Altered content, failed verification.</p></div>
       <ul class="spec__list">
         <li><b>Canonical:</b> one deterministic form per dataset, regardless of the machine. Cross-hardware results are in the Test Reports.</li>
-        <li><b>Tamper-evident:</b> changes to the committed content fail verification. In an exhaustive bit-flip test on a 1,000-element file, 38,430 of 38,440 flips were rejected. The other 10 decoded to identical content. <a href="integrity.html#tested" style="color:var(--gold);">See the test &rarr;</a></li>
+        <li><b>Tamper-evident:</b> changes to the committed content fail verification. In random bit-flip tests of the v3 build, 4,777 of 4,800 flips were rejected. The other 23 decoded to identical content; none changed the data and still passed. <a href="integrity.html#tested" style="color:var(--gold);">See the test &rarr;</a></li>
         <li><b>Reversible:</b> <code>unsort</code> restores the original bytes and order. The one exception is signed zeros and NaN payloads, which are collapsed to a canonical form by design.</li>
-        <li><b>Not a speed tax:</b> at 100 million elements, SPCMP is faster than <code>numpy.quicksort</code> on 18 of 20 dataset types in both runs. On uniform and normal data: 4.65&times; and 4.40&times; (CPU run), 4.77&times; and 4.31&times; (GPU run), and up to 27.09&times; on duplicate-heavy data. It is slower on subnormal and sawtooth data, and below roughly 100,000 elements. SPCMP&rsquo;s timings include compression and the unsort record, which the other sorts do not produce. Charts below.</li>
+        <li><b>Speed:</b> the sort step runs 2.8 to 3.9&times; faster than <code>numpy.sort</code> on random float32 data from 1M to 100M elements (best of 3 runs, 12 threads against numpy&rsquo;s one). The full pipeline, which also compresses, records the original positions and builds the Merkle root, is slower than a bare numpy sort on random data: 0.85 s for 100M uniform floats, timed inside the engine in memory, against 0.54 s, or 0.63&times;. Small inputs lose. Measurements and method are in <a href="spcmp-speed.html#benchmarks" style="color:var(--gold);">Performance Benchmarks</a>.</li>
       </ul>
       <p class="test-note" style="margin-top:14px;"><b>Where SPCMP stops:</b> the Merkle commitment establishes what the data contains. It does not establish who created the file. Authenticated Verification does: a detached digital signature binds the exact finished file to an authorized signing key, and is checked before the file is trusted. See <a href="integrity.html" style="color:var(--gold);">Three Layers of Integrity &rarr;</a></p>
     </div>
@@ -115,7 +363,8 @@
 <span class="term-dim"># 4. Compare for byte-for-byte recovery (data without signed zeros or NaN payloads)</span>
 <span class="term-cmd">cmp input.bin input.unsorted.bin</span></pre>
     </div>
-    <p class="test-note reveal-text" style="margin-top:14px;"><b>Note:</b> The verifier and signer are provided as native Linux ELF binaries that require glibc 2.14 or newer, including under WSL2, for broad compatibility across Linux environments. No Python installation or external dependencies are required.</p>
+    <p class="test-note reveal-text" style="margin-top:14px;"><b>Note:</b> The verifier and signer are statically linked native Linux binaries, including under WSL2. No Python installation and no external libraries are needed.</p>
+    <p class="test-note reveal-text" style="margin-top:10px;"><b>Input limit:</b> up to 4,294,967,294 float32 values per file (2^32 - 2). Larger inputs, and files whose size is not a multiple of 4 bytes, are rejected.</p>
 
     <h3 class="spec__sub reveal-text">Verify the Tools Before You Trust Them</h3>
     <p class="reveal-text" style="color:var(--text-dim); font-size:14.5px; line-height:1.7; max-width:66ch; margin-bottom:16px;">A verdict is only as trustworthy as the tool that gives it. Before first use, check the three binaries against the published checksums and the release signature. The checksum list, signature and public key are delivered with your licensed copy. Compare their contents with the values published here, or recreate the files from this page with the commands below and run the three checks.</p>
@@ -124,22 +373,22 @@
       <pre class="terminal-body"><span class="term-dim"># Public key</span>
 <span class="term-cmd">cat &gt; spcmp-release-public.pem &lt;&lt;'EOF'
 -----BEGIN PUBLIC KEY-----
-MCowBQYDK2VwAyEAUl1lqlSt3GlOLow+ZZDRNPneJs3nZlAqCAn+vXDUVCs=
+MCowBQYDK2VwAyEA2AQV37KbP3Amim1Z+Zo0cPl5651ibfej1tL/BFUAGRU=
 -----END PUBLIC KEY-----
 EOF</span>
 
 <span class="term-dim"># Signature (base64, 64 bytes when decoded)</span>
-<span class="term-cmd">echo '68tvTcbTLCuBourc4BZmytt9lKO8DqijAa1nyGBZNF7DwE6CRyb511dwd4rRVKVlwo9wiAQ19aNlHbdf+pdSBg==' | base64 -d &gt; SHA256SUMS.sig</span>
+<span class="term-cmd">echo 'Qc9zD904dKVtV82ZanXjNNT+Oug2xztH4fN4l1a1ehIlkRhBhB+98vbyeF7/6xHMh9NuKhi4rb/+xXLXGoYMBw==' | base64 -d &gt; SHA256SUMS.sig</span>
 
 <span class="term-dim"># Checksum list</span>
 <span class="term-cmd">cat &gt; SHA256SUMS &lt;&lt;'EOF'
-87d9bae298650ceb409b22a2f2063b9bd69508fa2ca38746cfd91cb760ff18cc  pcmp_sign
-8b1599160b2c2c8b56122895f3a53a43b93f7751c0f3dd30312aaaf19fc73fe6  verify
-57fb454f8f5b54034c8f2a13e65aa1b51d25356ea44fa26f4ff37b132057ddf9  verify_v2
+56ac91f7bb300203636831d288a40da7944b3b93fcf178b65e0a6affa614de38  pcmp_sign
+dbaf1b02f2731594d5eabc2de7fa6cd96ebcd5726811033f4999e38f1a3089c7  verify
+1c0c09b1773c5d126043b98abdba5636fd4de51a53e443494917c7535ee47b50  verify_v2
 EOF</span></pre>
     </div>
     <p class="reveal-text" style="color:var(--text-dim); font-size:14px; line-height:1.7; margin:16px 0 8px;">Release signing key fingerprint (SHA-256 of the DER public key):</p>
-    <p class="reveal-text" style="margin:0 0 18px;"><code style="word-break:break-all; color:var(--gold-bright);">0ca0ac5ba910e91b396b7c1285e9535d458746b49eecd705fad820a172c7c274</code></p>
+    <p class="reveal-text" style="margin:0 0 18px;"><code style="word-break:break-all; color:var(--gold-bright);">53fbd7b60dcca7682070afb16cd0982a0806ba33ece53c1131372b3b98710da6</code></p>
     <div class="terminal glass reveal-image">
       <div class="terminal-bar"><span class="terminal-title">verify the release</span></div>
       <pre class="terminal-body"><span class="term-dim"># 1. Check the public key fingerprint</span>
@@ -157,15 +406,30 @@ EOF</span></pre>
 
     <h3 class="spec__sub reveal-text">verify output</h3>
     <div class="terminal glass reveal-image">
-      <div class="terminal-bar"><span class="terminal-title">verify &middot; summary mode &middot; abbreviated</span></div>
-      <pre class="terminal-body"><span class="term-dim">$ </span><span class="term-cmd">./verify model_weights_1m.sorted.pcmp</span>
-[<span class="term-ok">OK</span>] model_weights_1m.sorted.pcmp n=1000000
+      <div class="terminal-bar"><span class="terminal-title">verify &middot; 260,000,000 floats &middot; format v3</span></div>
+      <pre class="terminal-body"><span class="term-dim">$ </span><span class="term-cmd">time ./verify u260.sorted.pcmp</span>
+[<span class="term-ok">OK</span>] u260.sorted.pcmp n=260000000 proof=v3 ordering=ok permutation=ok canonical=ok meta=ok root=ok
+<span class="term-dim">real    0m2.256s</span>
 
-<span class="term-dim">$ </span><span class="term-cmd">./verify model_weights_1m_altered.sorted.pcmp</span>
-[<span class="term-warn">FAIL</span>] model_weights_1m_altered.sorted.pcmp n=1000000
+<span class="term-dim">$ </span><span class="term-cmd">./verify --info u260.sorted.pcmp</span>
+valid                       : True
+magic                       : PCMP
+version                     : 3
+n                           : 260000000
+ordering_ok                 : True
+permutation_ok              : True
+meta_ok                     : True
+proof_type                  : 3
+chunk_bytes                 : 65536
+num_chunks                  : 3968
+stored_commitment_root      : 99281bc82885dfbf920be8570b26fd95e456af666c55a0b23712e24248d28e2b
+computed_commitment_root    : 99281bc82885dfbf920be8570b26fd95e456af666c55a0b23712e24248d28e2b
+commitment_match            : True
+merkle_match                : True
 
 <span class="term-dim"># exit status 0 = accepted, 1 = rejected, so it drops straight into a pipeline step</span></pre>
     </div>
+    <p class="test-note reveal-text" style="margin-top:14px;">Timed on a 12-thread laptop. The default output prints the same checks on one line; <code>--info</code> shows the stored and recomputed Merkle roots side by side.</p>
 
     <h3 class="spec__sub reveal-text">Layer 2: Sign and Verify with verify_v2</h3>
     <p class="test-note reveal-text" style="margin-bottom:14px;">Continues from the sorted file above. Generate your own key pair once, sign the sorted file with the private key, then verify with the matching public key. I never hold your private key. <code>verify_v2</code> authenticates the exact bytes first, then runs the same logical verification as <code>verify</code>.</p>
@@ -183,7 +447,7 @@ Public key:  pcmp_ed25519_public.pem (distribute through a trusted channel)
   --private-key pcmp_ed25519_private.pem \
   --key-id my-prod-key</span>
 Signed artifact: input.sorted.pcmp
-SHA-256:        64c9031104bc&hellip;
+SHA-256:        55acfec04e9a&hellip;
 Key ID:         my-prod-key
 Manifest:       input.sorted.pcmp.manifest.json
 
@@ -198,103 +462,23 @@ Artifact authentication:     <span class="term-ok">PASS</span>
   Exact-byte SHA-256:        <span class="term-ok">PASS</span>
   Key ID:                    my-prod-key
 SPCMP logical verification:  <span class="term-ok">PASS</span>
-Combined result:             <span class="term-ok">ACCEPT</span></pre>
+Combined result:             <span class="term-ok">ACCEPT</span>
+
+<span class="term-dim"># Prefer BLAKE3? Sign with --digest blake3. verify_v2 then reports:</span>
+  Exact-byte BLAKE3:         <span class="term-ok">PASS</span></pre>
     </div>
   </section>
 
-  <section id="scale">
+  <section id="more">
     <div class="section-head reveal-text">
-      <h2>How It Scales</h2>
-      <p>Watch the same job get bigger. Each lane shows how many elements per second an algorithm sustains as the dataset grows from 1,000 to 100,000,000. SPCMP&rsquo;s figure covers sorting, compression and building the unsort record. The others only sort.</p>
+      <h2>Keep reading</h2>
+      <p>The rest of the measurements live on their own pages, so each one stays short.</p>
     </div>
-    <div class="bench__tabs reveal-text" role="tablist" aria-label="Benchmark run">
-      <button type="button" class="env-tab" data-bench-dev="gpu">GPU run</button>
-      <button type="button" class="env-tab" data-bench-dev="cpu">CPU run</button>
-      <span class="bench__who" data-dev-label></span>
+    <div class="hub reveal-image">
+      <article class="brief glass"><div class="brief__tag">Compression</div><h3 class="serif">260M floats against six other methods.</h3><p>Sizes, times and a race, plus the 4.29 billion float run. SPCMP is smaller than zstd -19 and much faster, and it loses to byte-shuffle on size.</p><div class="brief__links"><a class="btn btn-solid" href="spcmp-compression.html">Compression, measured &rarr;</a></div></article>
+      <article class="brief glass"><div class="brief__tag">Speed</div><h3 class="serif">From 1,000 to 100 million elements.</h3><p>An interactive scale chart and race, then the benchmark tables. Small inputs lose and the end-to-end pipeline is slower than a bare numpy sort. It is all there.</p><div class="brief__links"><a class="btn btn-solid" href="spcmp-speed.html">Speed &rarr;</a></div></article>
+      <article class="brief glass"><div class="brief__tag">Validation</div><h3 class="serif">256 checks and the reports.</h3><p>The break-it harness and the primary-source reports.</p><div class="brief__links"><a class="btn btn-solid" href="spcmp-validation.html">Tests &amp; reports &rarr;</a></div></article>
     </div>
-    <div class="sr glass reveal-image" id="sr">
-      <div class="sr__top">
-        <div class="sr__n"><span>elements</span><b id="sr-n">1,000</b></div>
-        <div class="sr__head" id="sr-head" aria-live="polite"></div>
-      </div>
-      <div class="sr__lanes" id="sr-lanes"></div>
-      <svg class="sr__svg" id="sr-svg" viewBox="0 0 640 250" role="img" aria-label="Throughput against dataset size for each algorithm, log-log"></svg>
-      <div class="sr__ctrl">
-        <button type="button" class="sim__go" id="sr-play">&#9654; Play</button>
-        <input type="range" id="sr-t" min="0" max="1000" value="0" aria-label="Dataset size">
-        <select id="sr-type" aria-label="Dataset type"></select>
-      </div>
-      <p class="sim__foot">Measured at 1,000, 10,000, 100,000, 1,000,000, 10,000,000 and 100,000,000 elements. The glide between those sizes is interpolated. Throughput is total elements divided by total time across the chosen dataset types. <span data-dev-label></span>.</p>
-    </div>
-  </section>
-
-  <section id="simulation">
-    <div class="section-head reveal-text">
-      <h2>Speed Simulation</h2>
-      <p>Pick a dataset type and a size, then race SPCMP against numpy quicksort, numpy mergesort and C++ <code>std::sort</code>. Every bar is driven by the recorded times from the result files below, replayed with the slowest lane stretched to a few seconds. It is a replay, not a live benchmark.</p>
-    </div>
-    <div class="sim glass reveal-image" id="sim">
-      <div class="sim__ctrl">
-        <div><label for="sim-type">Dataset type</label><select id="sim-type"></select></div>
-        <div><label for="sim-n">Elements <span class="sim__n" id="sim-n-out"></span></label><input id="sim-n" type="range" min="0" max="5" step="1" value="5"></div>
-        <button type="button" class="sim__go" id="sim-go">&#9654; Run the race</button>
-      </div>
-      <div class="lanes" id="sim-lanes"></div>
-      <div class="sim__verdict" id="sim-verdict" aria-live="polite"></div>
-      <div class="ladder" id="sim-ladder" aria-label="SPCMP speedup over numpy quicksort at each size for this dataset type"></div>
-      <p class="sim__foot">Strip above: SPCMP speedup over numpy quicksort at each size for the selected type. Red means SPCMP was slower. <span data-dev-label></span>. A time shown as &lt;1 &micro;s is below the timer resolution of the run.</p>
-    </div>
-  </section>
-
-  <section id="benchmarks">
-    <div class="section-head reveal-text">
-      <h2>Performance Benchmarks</h2>
-    </div>
-    <p class="bench-note reveal-text">Reversibility and cryptographic proof should not cost you speed. I benchmarked SPCMP against numpy quicksort, mergesort, heapsort and stable, C++ <code>std::sort</code>, and Python <code>sorted()</code> across sizes from 1,000 to 100,000,000 elements and 20 dataset types. Times are best-of-N; speedup is numpy quicksort time divided by SPCMP-reported time. SPCMP&rsquo;s time covers three jobs: sorting, compression and building the unsort record. The other algorithms only sort. At 1,000 elements SPCMP takes roughly 90 to 270 &micro;s on both runs, against about 3 &micro;s for numpy quicksort, so numpy wins there. Against numpy quicksort the crossover sits around 100,000 to 1,000,000 elements on the CPU run (11 of 20 types faster at 100,000, 17 of 20 at 1,000,000) and around 1,000,000 to 10,000,000 elements on the GPU run (6 of 20 at 100,000, 12 of 20 at 1,000,000, 18 of 20 at 10,000,000).</p>
-    <div class="bench__tabs" role="tablist" aria-label="Benchmark run">
-      <button type="button" class="env-tab" data-bench-dev="gpu">GPU run</button>
-      <button type="button" class="env-tab" data-bench-dev="cpu">CPU run</button>
-      <span class="bench__who" data-dev-label></span>
-    </div>
-    <div class="deck reveal-image" id="deck" tabindex="0" role="group" aria-label="Benchmark charts. Hover or focus to spread the deck, then click a chart to inspect it." data-n="4">
-        <figure class="deck__card" style="--i:0"><img data-zoom data-group="bench" data-title="Throughput scaling" data-gpu="assets/speed_results/throughput_scaling_gpu.png" data-cpu="assets/speed_results/throughput_scaling_cpu.png" data-cap-gpu="GPU run (RTX 3050 6GB), average throughput. SPCMP is lowest of all at 1,000 and 10,000 elements and passes std::sort, numpy mergesort and stable between 100,000 and 1,000,000. numpy quicksort and heapsort stay ahead until between 1,000,000 and 10,000,000 elements; from 10,000,000 SPCMP is above every other algorithm and keeps rising to 100,000,000." data-cap-cpu="CPU run, average throughput. SPCMP is lowest of all at 1,000 and 10,000 elements and passes std::sort, numpy mergesort and stable by 100,000. numpy quicksort and heapsort stay ahead until between 1,000,000 and 10,000,000 elements; from 10,000,000 SPCMP is above every other algorithm. It peaks at 10,000,000 and is lower at 100,000,000." src="assets/speed_results/throughput_scaling_gpu.png" alt="Throughput scaling" loading="lazy" decoding="async"><figcaption>Throughput scaling</figcaption></figure>
-        <figure class="deck__card" style="--i:1"><img data-zoom data-group="bench" data-title="Speedup by dataset type" data-gpu="assets/speed_results/speedup_ranking_gpu.png" data-cpu="assets/speed_results/speedup_ranking_cpu.png" data-cap-gpu="GPU run. Averaged across all sizes, including the small sizes where SPCMP loses: faster than numpy quicksort on 16 of 20 types. Top: duplicate_heavy_tail 17.09x, sorted_ascending 10.97x, sorted_descending 6.02x; normal 2.19x, uniform_random 2.18x. Below 1.0x: clustered 0.86x, few_unique 0.78x, sawtooth 0.77x, subnormals 0.13x." data-cap-cpu="CPU run. Averaged across all sizes, including the small sizes where SPCMP loses: faster than numpy quicksort on 18 of 20 types. Top: duplicate_heavy_tail 17.04x, sorted_ascending 11.73x, sorted_descending 5.85x; uniform_random 2.53x, normal 2.26x. Below 1.0x: few_unique 0.50x, subnormals 0.22x." src="assets/speed_results/speedup_ranking_gpu.png" alt="Speedup by dataset type" loading="lazy" decoding="async"><figcaption>Speedup by dataset type</figcaption></figure>
-        <figure class="deck__card" style="--i:2"><img data-zoom data-group="bench" data-title="Speedup heatmap" data-gpu="assets/speed_results/speedup_heatmap_gpu.png" data-cpu="assets/speed_results/speedup_heatmap_cpu.png" data-cap-gpu="Values above 1.0x mean SPCMP is faster than numpy quicksort; the colour scale starts at 0x, so low values above 1.0x also look red. At 1,000 elements SPCMP is slower on 15 of the 17 types that registered a time. It is faster on 4 of 20 types at 10,000, 6 at 100,000, 12 at 1,000,000, and 18 at both 10,000,000 and 100,000,000. At 100,000,000 it reaches 4.77x and 4.31x on uniform and normal data and 25.52x on duplicate_heavy_tail; it is slower on sawtooth (0.77x) and subnormals (0.37x)." data-cap-cpu="Values above 1.0x mean SPCMP is faster than numpy quicksort; the colour scale starts at 0x, so low values above 1.0x also look red. At 1,000 elements SPCMP is slower on 15 of the 16 types that registered a time. It is faster on 4 of 20 types at 10,000, 11 at 100,000, 17 at 1,000,000, and 18 at both 10,000,000 and 100,000,000. At 100,000,000 it reaches 4.65x and 4.40x on uniform and normal data and 27.09x on duplicate_heavy_tail; it is slower on sawtooth (0.50x) and subnormals (0.12x)." src="assets/speed_results/speedup_heatmap_gpu.png" alt="Speedup heatmap" loading="lazy" decoding="async"><figcaption>Speedup heatmap</figcaption></figure>
-        <figure class="deck__card" style="--i:3"><img data-zoom data-group="bench" data-title="All dataset types" data-gpu="assets/speed_results/all_types_grid_gpu.png" data-cpu="assets/speed_results/all_types_grid_cpu.png" data-cap-gpu="Sort time against size for each of the 20 dataset types, all algorithms, log-log (GPU run)." data-cap-cpu="Sort time against size for each of the 20 dataset types, all algorithms, log-log (CPU run)." src="assets/speed_results/all_types_grid_gpu.png" alt="All dataset types" loading="lazy" decoding="async"><figcaption>All dataset types</figcaption></figure>
-      </div>
-    <p class="deck__hint reveal-text">Hover to spread the deck. Click a chart to inspect it, then use the arrow keys to move through them. The run toggle above switches every chart.</p>
-    <div class="doc-subhead mono reveal-text" style="color:var(--text-faint); font-size:12px; letter-spacing:.02em; margin-bottom:8px;">Raw results</div>
-    <div class="bench-files reveal-text">
-      <a href="assets/speed_results/gpu_benchmark.txt" download="gpu_benchmark.txt" class="btn btn-dl"><span class="ico" aria-hidden="true">&#8595;</span>GPU run results</a>
-      <a href="assets/speed_results/cpu_benchmark.txt" download="cpu_benchmark.txt" class="btn btn-dl"><span class="ico" aria-hidden="true">&#8595;</span>CPU run results</a>
-    </div>
-  </section>
-
-  <section id="validation">
-    <div class="section-head reveal-text">
-      <h2>Test Suite &amp; Validation</h2>
-    </div>
-    <ul class="spec__list reveal-text">
-      <li><b>SPCMP:</b> 42/42 adversarial assertions passed (NaNs, subnormals, extreme boundaries).</li>
-    </ul>
-  </section>
-
-  <section id="reports">
-    <div class="section-head reveal-text">
-      <h2>Test Reports</h2>
-      <p>Primary source documents. Not marketing copy.</p>
-    </div>
-    <div class="doc-subhead mono reveal-text" style="color:var(--text-faint); font-size:12px; letter-spacing:.02em; margin-bottom:8px;">SPCMP / Samayuktam</div>
-    <table class="ledger reveal-text">
-      <tr><th>Report</th><th>Scope</th><th>Link</th></tr>
-      <tr><td>PCMP / SPCMP Verification Report <span style="color:var(--sage); font-size:12px;">42/42 PASS</span></td><td>Every IEEE-754 edge case and degenerate array shape, checked against an independent Python oracle</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/PCMP-SPCMP%20Verification%20Report.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-      <tr><td>SPCMP Cross-Hardware Verification</td><td>Google CPU, TPU, GPU, and a native GPU node -- identical Merkle root and hash on all four</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/SPCMP_Cross_Hardware_Verification_Report.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-      <tr><td>Cross-Machine Determinism</td><td>20 sort runs, 4 heterogeneous machines, 5 files each -- zero divergent hashes</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/Cross-Machine-Determinism.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-      <tr><td>SPCMP Determinism Report</td><td>Top-k / bottom-k convergence; documents the honest scalar-reduction limit</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/SPCMP%20DETERMINISM%20Report.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-      <tr><td>Aerospace Verification Proof</td><td>40/40 assertions -- radiation bit-flip absorption, telemetry compression, GNC-loop determinism</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/SPCMP_Aerospace_Proof_Report.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-      <tr><td>Scale Test Report</td><td>32 runs, 100k to 1B float32 elements, 8 data patterns -- zero failures</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/samayuktam_scale_report.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-      <tr><td>Samayuktam Sorting Benchmark</td><td>CPU/GPU sort timing vs NumPy quicksort/mergesort/stable; 4.3&ndash;4.8&times; on uniform and normal at 100M elements, up to 27&times; on duplicate_heavy_tail</td><td><a href="https://github.com/SwapnopamMitra/Samayuktam-Pilot/raw/main/SPCMP/Processing%20benchmark.pdf" target="_blank" rel="noopener" style="color:var(--gold);">PDF</a></td></tr>
-    </table>
   </section>
 
   <section id="cta">

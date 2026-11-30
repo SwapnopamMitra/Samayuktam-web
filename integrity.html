@@ -4,40 +4,59 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Three Layers of Integrity -- Samayuktam</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/images/favicon-192.png">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/film.css">
 <link rel="stylesheet" href="css/festive.css">
 <link rel="stylesheet" href="css/divergence.css">
 <link rel="stylesheet" href="css/pages.css">
 <link rel="stylesheet" href="css/integrity.css">
+<link rel="stylesheet" href="css/flow.css">
+<link rel="stylesheet" href="css/nav.css">
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="js/terminal.js" defer></script>
 <script src="js/main.js" defer></script>
+<script src="js/showcase.js" defer></script>
 <script src="js/film.js" defer></script>
 <script src="js/lightbox.js" defer></script>
 <script src="js/integrity.js" defer></script>
-<script src="js/pipeline.js" defer></script>
+<script src="js/flow.js" defer></script>
+<noscript><style>.billion .tl{opacity:1;transform:none}.race .lane__bar{width:var(--w)}</style></noscript>
+<script src="js/nav.js" defer></script>
 </head>
 <body>
 <div class="grain"></div>
 <div class="cursor-dot"></div>
 
-<nav class="site-nav">
+<nav class="site-nav" id="site-nav" aria-label="Main">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
   <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home">
     <img src="assets/images/page_logo.png" alt="Samayuktam logo">
+    <span class="brand__rule" aria-hidden="true"></span>
     <span class="serif" style="font-weight:600;">Samayuktam</span>
   </a>
-  <div class="links">
-    <a href="index.html#proof">The Problem</a>
-    <a href="journey.html">Journey</a>
-    <a href="specs.html">Specs</a>
-    <a href="spcmp.html">SPCMP</a>
-    <a href="integrity.html" class="active">Integrity</a>
-    <a href="divergence.html">Divergence</a>
-    <a href="model-drift.html">Model Drift</a>
-    <a href="pilot.html">Pilot</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html#proof">The Problem</a></li>
+      <li><a class="nav-link" href="spcmp.html">SPCMP</a></li>
+      <li><a class="nav-link" href="specs.html#cagm">CAGM</a></li>
+      <li class="nav-item nav-item--mega">
+        <button class="nav-link nav-trigger is-current" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mega">Explore<svg class="nico nav-chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button>
+        <div class="mega" id="mega" role="region" aria-label="Explore Samayuktam">
+          <svg class="mega__waves" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 290 C 140 170, 290 360, 450 250 S 700 120, 800 180"/><path d="M0 301 C 140 184, 290 367, 450 261 S 700 136, 800 191"/><path d="M0 312 C 140 198, 290 374, 450 272 S 700 152, 800 202"/><path d="M0 323 C 140 212, 290 381, 450 283 S 700 168, 800 213"/><path d="M0 334 C 140 226, 290 388, 450 294 S 700 184, 800 224"/><path d="M0 345 C 140 240, 290 395, 450 305 S 700 200, 800 235"/><path d="M0 356 C 140 254, 290 402, 450 316 S 700 216, 800 246"/><path d="M0 367 C 140 268, 290 409, 450 327 S 700 232, 800 257"/><path d="M0 378 C 140 282, 290 416, 450 338 S 700 248, 800 268"/></svg>
+          <div class="mega__inner">
+            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>One obsession with determinism, followed through sorting, storage, and search.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>Why float32</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html" aria-current="page"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-validation.html#reports"><span>Tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li><a class="nav-link" href="pilot.html">Pilot</a></li>
+    </ul>
   </div>
 </nav>
 
@@ -66,7 +85,7 @@
       <span class="ig-tag">LAYER 1</span>
       <div>
         <h3 class="serif">Logical-Content Integrity</h3>
-        <p><b>SPCMP&rsquo;s content commitment</b>, built on SHA-256 Merkle hashing, detects any alteration of the decoded data: the float32 values and their original order.</p>
+        <p><b>SPCMP&rsquo;s content commitment</b>, built on SHA-256 Merkle hashing, detects any alteration of the decoded data: the float32 values and their original order. In v3 each block hash covers the block&rsquo;s position, its element count and its decoded keys and permutation indices. Element count, block size and format version are validated separately, not hashed into the root.</p>
         <p>If the decoded content is identical, the commitment passes. A change that touches only the compression layer, and leaves the data byte-for-byte the same, is not a change to the data.</p>
         <p class="test-note"><b>Limit:</b> the commitment travels inside the file. Someone who can rewrite the file can recompute it. Layer 1 catches corruption and edits that leave the commitment alone. It does not say who made the file.</p>
       </div>
@@ -125,29 +144,49 @@
   <section id="story">
     <div class="section-head reveal-text">
       <h2>How It Protects a Company</h2>
-      <p>One file&rsquo;s journey from a company&rsquo;s build server to its receiving pipeline. Eight scenes show attacks I tested, including a size bomb. Two show what the verifier does not stop. Pick a pipeline to see where the verifier fits. This is an illustration, not a live system.</p>
+      <p>One file&rsquo;s journey from a company&rsquo;s build server to its receiving pipeline. Nine scenes show cases I tested, including a size bomb. One shows a stored Merkle root that does not match, which the verifier rejects even though the data decodes. Two show what the verifier does not stop. Pick a pipeline to see where the verifier fits. This is an illustration, not a live system.</p>
     </div>
-    <div class="pl glass reveal-text" id="pl">
-      <p class="pl-nojs">Eight attacks were tested: a file altered in transit, an edited manifest, a wrong key, a damaged manifest, a signed but logically invalid file, a tampered permutation, a size bomb, and malformed input, with a valid file as the control. Two cases are not stopped by the verifier: a replayed older release and a stolen signing key.</p>
-      <div class="pl-ui">
-        <div class="pl-ex"><span class="pl-exl">Where it fits</span><div class="pl-exb"></div></div>
-        <p class="pl-fit"></p>
-        <div class="pl-pipe" hidden>
-          <ol class="pl-steps">
+    <div class="fx reveal-text" id="fx">
+      <p class="fx-nojs">Eight attacks were tested: a file altered in transit, an edited manifest, a wrong key, a damaged manifest, a signed but logically invalid file, a tampered permutation, a size bomb, malformed input, and a stored Merkle root that does not match, with a valid file as the control. Two cases are not stopped by the verifier: a replayed older release and a stolen signing key.</p>
+      <aside class="fx-side" aria-hidden="true">
+        <svg class="fx-logo" viewBox="0 0 60 60"><path d="M30 3 35 25 57 30 35 35 30 57 25 35 3 30 25 25Z"/><path d="M30 14 33 27 46 30 33 33 30 46 27 33 14 30 27 27Z"/><circle cx="30" cy="30" r="2.4" class="core"/></svg>
+        <p class="fx-word">SPCMP</p>
+        <div class="fx-rule"></div>
+        <ul class="fx-motto"><li>CANONICALIZE.</li><li>COMMIT.</li><li>VERIFY.</li></ul>
+        <svg class="fx-wave" viewBox="0 0 168 190" preserveAspectRatio="none"><path d="M0 150 C40 120 70 170 110 130 S160 90 168 100"/><path d="M0 160 C40 130 70 180 110 140 S160 100 168 110"/><path d="M0 170 C40 140 70 190 110 150 S160 110 168 120"/><path d="M0 180 C40 150 70 200 110 160 S160 120 168 130"/><path d="M0 140 C40 110 70 160 110 120 S160 80 168 90"/></svg>
+        <span class="fx-ver"><i></i>SPCMP v3</span>
+      </aside>
+      <div class="fx-main">
+        <div class="fx-tabs" role="tablist" aria-label="Pipeline"></div>
+        <header class="fx-head">
+          <div class="fx-eyebrow"><span>Integration flow</span><i></i></div>
+          <div class="fx-titlerow">
+            <div><h3 class="fx-title"></h3><p class="fx-sub"></p></div>
+            <span class="fx-pill ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v6c0 4.500-3.200 7.800-8 9-4.800-1.200-8-4.500-8-9V6Z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></svg><b></b></span>
+          </div>
+        </header>
+        <div class="fx-scenes" role="group" aria-label="Scenes"></div>
+        <div class="fx-stage">
+          <svg class="fx-svg" viewBox="0 30 1000 440" role="img" aria-label="An isometric flow of a sealed file from its producer through signing and storage to the verifier, then on to the ingestion gate and consumer, or to quarantine, with an audit log"></svg>
+          <div class="fx-ctl"><button type="button" class="fx-prev">Back</button><button type="button" class="fx-play">Play</button><button type="button" class="fx-next">Next</button><span class="fx-count"></span></div>
+        </div>
+        <div class="fx-extra" hidden>
+          <ol class="fx-steps">
             <li class="y">Export<small>yours</small></li><li>Seal<small>spcmp</small></li><li>Sign<small>pcmp_sign</small></li><li class="y">Encrypt<small>yours</small></li><li class="y">Store<small>yours</small></li><li class="y">Decrypt<small>yours</small></li><li>Verify<small>verify_v2</small></li><li>Unsort<small>spcmp</small></li><li class="y">Load<small>yours</small></li>
           </ol>
-          <p class="pl-res">Tested on a 29.3 MiB SQLite database: 0 of 30,703,616 bytes differed after the round trip. The sealed file was 2.2 MiB, with zstd -19 at 1.29 MiB and xz -9 at 1.24 MiB. AES-256-GCM added 28 bytes, the decrypted file was accepted, and a one-bit change was rejected.</p>
-          <details class="pl-code"><summary>Encrypt and decrypt example (your tooling, your keys)</summary><pre>key = AESGCM.generate_key(bit_length=256)
+          <p class="fx-res">Tested on a 29.3 MiB SQLite database: 0 of 30,703,616 bytes differed after the round trip. The sealed file was 2.2 MiB, with zstd -19 at 1.29 MiB and xz -9 at 1.24 MiB. AES-256-GCM added 28 bytes, the decrypted file was accepted, and a one-bit change was rejected.</p>
+          <details class="fx-code"><summary>Encrypt and decrypt example (your tooling, your keys)</summary><pre>key = AESGCM.generate_key(bit_length=256)
 nonce = os.urandom(12)
 blob = nonce + AESGCM(key).encrypt(nonce, pcmp_bytes, b"label")
 pcmp_bytes = AESGCM(key).decrypt(blob[:12], blob[12:], b"label")</pre></details>
         </div>
-        <div class="pl-tabs" role="group" aria-label="Scenes"></div>
-        <span class="pl-tag ok"></span>
-        <svg class="pl-svg" viewBox="0 -34 800 380" role="img" aria-label="An isometric circuit showing a file moving from build and sign, through transit, to the verifier, then to the company pipeline or a quarantine block"></svg>
-        <div class="pl-cap" aria-live="polite"></div>
-        <div class="pl-ctl"><button type="button" class="pl-prev">Back</button><button type="button" class="pl-play">Play</button><button type="button" class="pl-next">Next</button><span class="pl-count"></span></div>
-        <p class="pl-note">The verifier is stateless by design. Release order, freshness and key custody belong to your pipeline.</p>
+        <div class="fx-adv plain" aria-live="polite">
+          <span class="fx-adv-i" aria-hidden="true">i</span>
+          <div><h4 class="fx-adv-t"></h4><p class="fx-adv-x"></p></div>
+          <ul class="fx-checks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.500 2.800 2.800L16 9.500"/></svg>Canonical representation</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.500 2.800 2.800L16 9.500"/></svg>Tamper-evident verification</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.500 2.800 2.800L16 9.500"/></svg>One command, every layer</li></ul>
+          <a class="fx-more" href="#profiles">Learn more<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+        </div>
+        <p class="fx-note">The verifier is stateless by design. Release order, freshness and key custody belong to your pipeline.</p>
       </div>
     </div>
   </section>
@@ -196,31 +235,16 @@ pcmp_bytes = AESGCM(key).decrypt(blob[:12], blob[12:], b"label")</pre></details>
   <section id="tested">
     <div class="section-head reveal-text">
       <h2>What I Tested</h2>
-      <p>I flipped every single bit of a small SPCMP file, one at a time, and asked the verifier about each copy.</p>
+      <p>I flipped random single bits in signed SPCMP files, one at a time, and asked the verifier about each copy.</p>
     </div>
-    <div class="ig-stats reveal-text">
-      <div class="ig-stat"><b id="ig-tested">38,440</b><span>single-bit flips tested</span></div>
-      <div class="ig-stat ig-stat--ok"><b id="ig-rejected">38,430</b><span>rejected by the verifier</span></div>
-      <div class="ig-stat ig-stat--hit"><b id="ig-hits">10</b><span>accepted &middot; decoded content identical to the original</span></div>
+    <h3 class="spec__sub reveal-text">v3 build, random bit flips</h3>
+    <div class="stat-strip reveal-image" data-showcase>
+      <div><b data-count="256" data-dec="0">256</b><span>checks passed, 0 failed</span></div>
+      <div><b data-count="4777" data-dec="0">4,777</b><span>of 4,800 random bit flips rejected (99.52%)</span></div>
+      <div><b>0</b><span>accepted with different content</span></div>
+      <div><b>0</b><span>Layer 2 accepts, 0 crashes</span></div>
     </div>
-    <div class="ig-wall glass reveal-image">
-      <canvas id="ig-wall" aria-label="Wall of 38,440 dots, one per bit flip. 38,430 are rejected; 10 gold dots passed and decode to identical content."></canvas>
-      <div class="ig-wall__cap">
-        <span class="ig-keys"><span><i style="background:#7fbf92"></i>rejected</span><span><i style="background:#F2B04A"></i>accepted, content identical</span></span>
-        <span>Counts are measured. Dot positions are illustrative.</span>
-        <button type="button" id="ig-replay">Replay</button>
-      </div>
-    </div>
-
-    <ol class="ig-method reveal-text">
-      <li>Take a 1,000-element float32 file in SPCMP form (4,805 bytes).</li>
-      <li>Flip one bit. Run the verifier on the altered copy. Repeat for every bit of every byte.</li>
-      <li>Record every altered copy the verifier still accepts.</li>
-      <li>Decode each accepted copy and compare it with the original.</li>
-    </ol>
-
-    <p class="bench-note reveal-text" style="margin-top:20px;"><b style="color:var(--text);">Result.</b> 38,430 of 38,440 flips were rejected. The 10 that passed were bits inside the compression layer, and all 10 decoded to content byte-identical to the original. If the decoded content is identical, the commitment passes. That is the correct answer for Layer 1, and exactly why Layer 2 signs the file&rsquo;s exact bytes.</p>
-
+    <p class="bench-note reveal-text">v3 build, random single-bit flips on two files (3,451 B: 3,977 of 4,000 rejected; 350,929 B: 800 of 800 rejected). The 23 flips that were accepted decoded to byte-identical content. None of the flips changed the decoded data and still passed. Every row is in the <a href="report.html#tamper" style="color:var(--gold);">break-it report</a>.</p>
     <div class="ledger-wrap reveal-text">
     <table class="ledger">
       <tr><th>Test</th><th>Scope</th><th>Result</th></tr>
@@ -228,7 +252,8 @@ pcmp_bytes = AESGCM(key).decrypt(blob[:12], blob[12:], b"label")</pre></details>
       <tr><td>Swap two positions</td><td>SPCMP test file</td><td class="pass">Rejected</td></tr>
       <tr><td>Hostile-artifact regression</td><td>Malformed and hostile test artifacts</td><td class="pass">15 of 15 rejected</td></tr>
       <tr><td>Boundary cases</td><td>Empty input, single element, size boundaries</td><td class="pass">Passed</td></tr>
-      <tr><td>Flip every single bit</td><td>1,000-element float32 file, 4,805 bytes, 38,440 flips</td><td class="pass">38,430 rejected; 10 accepted, content identical</td></tr>
+      <tr><td>Legacy v1 files</td><td>format-1 suite, 33 checks</td><td class="pass">v1 still verifies; bit flips on v1 files rejected</td></tr>
+      <tr><td>Flip random single bits</td><td>v3 build, two files (3,451 B and 350,929 B), 4,800 flips</td><td class="pass">4,777 rejected; 23 accepted, content identical</td></tr>
     </table>
     </div>
 
@@ -246,11 +271,11 @@ pcmp_bytes = AESGCM(key).decrypt(blob[:12], blob[12:], b"label")</pre></details>
     </table>
     </div>
     <div class="ig-stats reveal-text" style="margin-top:18px;">
-      <div class="ig-stat ig-stat--plain"><b>32 / 32</b><span>consolidated regression assertions passed</span></div>
+      <div class="ig-stat ig-stat--plain"><b>32 / 32</b><span>consolidated regression assertions passed (earlier build)</span></div>
       <div class="ig-stat" style="grid-column: span 2;"><span style="margin:0;font-size:12.5px;line-height:1.65;color:var(--text-dim);letter-spacing:0;">The campaigns cover Ed25519 signatures with wrong, mismatched and foreign keys; malformed, missing, duplicate and unknown manifest fields; tampered artifact bytes; empty, truncated and malformed artifacts; permutation swaps and duplicates; commitment mismatches; and deterministic commitments. A valid signature alone cannot make an invalid artifact acceptable. Separate campaigns recorded 16/16 authentication, 16/16 malformed-input parser, 4/4 direct commitment and 5/5 serialized mutation tests. They overlap, so the counts are not summed. A one-bit change at the midpoint of a 2.2 MB sealed artifact, with the original signed manifest in place, was rejected at Layer 2. An artifact encrypted with AES-256-GCM and decrypted again was accepted, which confirms that verification belongs after decryption.</span></div>
     </div>
     <aside class="test-note test-note--block reveal-text ig-limits">
-      <p><b>What this test does not show:</b> It covers one small file. Larger files have larger compressed regions and may contain more of the harmless kind. It does not test someone who can rewrite the file and its commitment, which is what Layer 2 is for. It does not test whether a computation ran correctly. Four targeted hostile-input cases were rejected by the compiled verifier: a float-payload and a permutation decompression bomb, each at its size limit; a forged 10,000-chunk metadata block; and a huge declared element count with a tiny body. A genuine file with thousands of chunks, broader hostile-input testing, replay and freshness checks, and exhaustive fuzzing were not tested, and this is not an independent security audit.</p>
+      <p><b>What this test does not show:</b> It covers two files, 3,451 B and 350,929 B. Larger files have larger compressed regions and may contain more of the harmless kind. It does not test someone who can rewrite the file and its commitment, which is what Layer 2 is for. It does not test whether a computation ran correctly. Four targeted hostile-input cases were rejected by the compiled verifier: a float-payload and a permutation decompression bomb, each at its size limit; a forged 10,000-chunk metadata block; and a huge declared element count with a tiny body. A genuine file with thousands of chunks, broader hostile-input testing, replay and freshness checks, and exhaustive fuzzing were not tested, and this is not an independent security audit.</p>
     </aside>
   </section>
 
@@ -272,6 +297,7 @@ pcmp_bytes = AESGCM(key).decrypt(blob[:12], blob[12:], b"label")</pre></details>
       <tr><td>Wrong code ran, but the output is validly signed</td><td class="ig-no">Not detected</td><td class="ig-no">Not detected; execution attestation</td></tr>
     </table>
     </div>
+    <p class="bench-note reveal-text" style="margin-top:18px;">Against gzip, bzip2, xz, zstd and raw + sha256, silent corruption on 2,000 random flips was 0 for every format including SPCMP. That is parity. What the others do not give you is a canonical form, an order commitment and a one-command verify.</p>
     <p class="test-note reveal-text" style="margin-top:18px;"><b>Assumptions:</b> Layer 1 binds both the values and their original order. Layer 2 signs a manifest that contains the exact file digest. The verifier pins the signing key independently, not from the file it is checking.</p>
     <p class="bench-note reveal-text" style="margin-top:18px;">Cryptographic commitments establish the integrity of the data they cover. Signatures bind an artifact to a signing key and an authenticated statement about it. Neither establishes that the computation was correct or that the signer was authorised for this specific operation. A validly signed artifact can faithfully preserve an incorrect model output.</p>
   </section>

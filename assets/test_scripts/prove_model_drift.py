@@ -47,7 +47,6 @@ model = nn.Sequential(
 optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
 loss_fn = nn.BCELoss()
 
-# Training
 model.train()
 for epoch in range(5):
     optimizer.zero_grad()

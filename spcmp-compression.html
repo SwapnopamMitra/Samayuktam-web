@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPCMP Compression -- Samayuktam</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/images/favicon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/film.css">
+<link rel="stylesheet" href="css/festive.css">
+<link rel="stylesheet" href="css/divergence.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/nav.css">
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/terminal.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/showcase.js" defer></script>
+<script src="js/why.js" defer></script>
+<script src="js/film.js" defer></script>
+<script src="js/lightbox.js" defer></script>
+<script src="js/divergence.js" defer></script>
+<noscript><style>.billion .tl{opacity:1;transform:none}.race .lane__bar{width:var(--w)}</style></noscript>
+<script src="js/nav.js" defer></script>
+</head>
+<body>
+<div class="grain"></div>
+<div class="cursor-dot"></div>
+
+<nav class="site-nav" id="site-nav" aria-label="Main">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
+  <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home">
+    <img src="assets/images/page_logo.png" alt="Samayuktam logo">
+    <span class="brand__rule" aria-hidden="true"></span>
+    <span class="serif" style="font-weight:600;">Samayuktam</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html#proof">The Problem</a></li>
+      <li><a class="nav-link is-current" href="spcmp.html">SPCMP</a></li>
+      <li><a class="nav-link" href="specs.html#cagm">CAGM</a></li>
+      <li class="nav-item nav-item--mega">
+        <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mega">Explore<svg class="nico nav-chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button>
+        <div class="mega" id="mega" role="region" aria-label="Explore Samayuktam">
+          <svg class="mega__waves" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 290 C 140 170, 290 360, 450 250 S 700 120, 800 180"/><path d="M0 301 C 140 184, 290 367, 450 261 S 700 136, 800 191"/><path d="M0 312 C 140 198, 290 374, 450 272 S 700 152, 800 202"/><path d="M0 323 C 140 212, 290 381, 450 283 S 700 168, 800 213"/><path d="M0 334 C 140 226, 290 388, 450 294 S 700 184, 800 224"/><path d="M0 345 C 140 240, 290 395, 450 305 S 700 200, 800 235"/><path d="M0 356 C 140 254, 290 402, 450 316 S 700 216, 800 246"/><path d="M0 367 C 140 268, 290 409, 450 327 S 700 232, 800 257"/><path d="M0 378 C 140 282, 290 416, 450 338 S 700 248, 800 268"/></svg>
+          <div class="mega__inner">
+            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>One obsession with determinism, followed through sorting, storage, and search.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>Why float32</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html" aria-current="page"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-validation.html#reports"><span>Tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li><a class="nav-link" href="pilot.html">Pilot</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section class="page-hero">
+    <div class="section-head reveal-text">
+      <div class="crumb"><a href="spcmp.html">&larr; SPCMP</a></div>
+      <h1>Compression, measured</h1>
+      <p>SPCMP against six other methods on 260 million random floats, and one run at 4.29 billion. I show where it wins and where it loses.</p>
+    </div>
+    <div class="cta-row">
+      <a href="#compression" class="btn">The 260M table &darr;</a>
+      <a href="#chonk" class="btn">4.29 billion floats &darr;</a>
+      <a href="spcmp-speed.html" class="btn">Speed &rarr;</a>
+      <a href="spcmp-validation.html" class="btn">Tests &amp; reports &rarr;</a>
+    </div>
+  </section>
+
+  <section id="compression">
+    <div class="section-head reveal-text">
+      <h2>Compression, Measured</h2>
+      <p>260,000,000 float32 values drawn uniformly from -1,000,000 to +1,000,000 (1,040,000,000 bytes), generated with numpy the same way as the 4.29B file below, as a separate file. Single runs on one machine.</p>
+    </div>
+    <div class="ledger-wrap reveal-text">
+      <table class="ledger">
+        <tr><th>Method</th><th class="num">Bytes</th><th class="num">Ratio (in/out)</th><th class="num">Time</th></tr>
+        <tr><td>SPCMP (sorted, order record, Merkle root)</td><td class="num">915,657,640</td><td class="num">1.136</td><td class="num">6.8, 7.5 and 7.7 s: the whole <code>spcmp sort</code> command, run three separate times</td></tr>
+        <tr><td>gzip -9</td><td class="num">959,646,423</td><td class="num">1.084</td><td class="num">48.6 s</td></tr>
+        <tr><td>bzip2 -9</td><td class="num">968,814,164</td><td class="num">1.074</td><td class="num">93.0 s</td></tr>
+        <tr><td>zstd -19 -T0</td><td class="num">958,056,932</td><td class="num">1.086</td><td class="num">64.7 s</td></tr>
+        <tr><td>xz -9e -T0</td><td class="num">924,052,828</td><td class="num">1.126</td><td class="num">350.3 s</td></tr>
+        <tr><td>byte-shuffle + xz -9e</td><td class="num">871,173,344</td><td class="num">1.194</td><td class="num">382.0 s</td></tr>
+        <tr><td>byte-shuffle + zstd -19</td><td class="num">866,162,057</td><td class="num">1.201</td><td class="num">135.5 s</td></tr>
+      </table>
+    </div>
+    <p class="bench-note reveal-text" style="margin-top:14px;"><b>How the SPCMP time was measured.</b> It is the wall-clock time of the whole command <code>spcmp sort</code>, from reading the input file to finishing the output file. I ran that command three separate times on the same file. Each run did one sort (the default, <code>--runs 1</code>); it is not a best of three, and the three numbers are not stages of one run. The race below uses the slowest of the three, 7.7 s. A fourth run took 9.4 s while I was closing applications, so I left it out. The other methods (gzip, bzip2, zstd, xz and the byte-shuffle pairs) were each run once. Files were on a Windows-mounted disk. xz was limited to 2 threads by its memory cap, so its time is pessimistic. gzip and bzip2 are single-threaded. SPCMP does more work than the others (sort, order record, Merkle root). A native-storage re-run is pending.</p>
+    <div class="sim glass reveal-image race" data-showcase style="margin-top:22px;">
+      <div class="race__top"><div class="race__clock">wall clock<b data-clock>382.0 s</b></div><button type="button" class="sim__go" data-replay hidden>&#9654; Replay</button></div>
+      <div class="lanes">
+        <div class="lane lane--spcmp"><span class="lane__name">SPCMP</span><span class="lane__track"><div class="lane__bar" style="--w:2%"></div></span><span class="lane__t">7.7 s</span></div>
+        <div class="lane"><span class="lane__name">gzip -9</span><span class="lane__track"><div class="lane__bar" style="--w:12.7%"></div></span><span class="lane__t">48.6 s</span></div>
+        <div class="lane"><span class="lane__name">zstd -19</span><span class="lane__track"><div class="lane__bar" style="--w:16.9%"></div></span><span class="lane__t">64.7 s</span></div>
+        <div class="lane"><span class="lane__name">bzip2 -9</span><span class="lane__track"><div class="lane__bar" style="--w:24.3%"></div></span><span class="lane__t">93.0 s</span></div>
+        <div class="lane"><span class="lane__name">shuffle + zstd -19</span><span class="lane__track"><div class="lane__bar" style="--w:35.5%"></div></span><span class="lane__t">135.5 s</span></div>
+        <div class="lane"><span class="lane__name">xz -9e</span><span class="lane__track"><div class="lane__bar" style="--w:91.7%"></div></span><span class="lane__t">350.3 s</span></div>
+        <div class="lane"><span class="lane__name">shuffle + xz -9e</span><span class="lane__track"><div class="lane__bar" style="--w:100%"></div></span><span class="lane__t">382.0 s</span></div>
+      </div>
+      <p class="race__note">Time is scaled: 9 s on screen is 382 s measured. Every bar and timer runs off the one clock.</p>
+      <p class="sim__foot">Time to produce the output, 260M floats. SPCMP is 8.4&times; faster than zstd -19 and 17.6&times; faster than shuffle + zstd -19 on these runs (7.7 s, the slowest quiet run). It is 5.7% larger than shuffle + zstd. Speed is the trade, not size.</p>
+    </div>
+    <div class="spec reveal-text" style="margin-top:16px;">
+      <div class="spec__row"><span class="spec__label">What It Shows</span><p>SPCMP&rsquo;s file is 4.4% to 5.5% smaller than zstd -19, gzip and bzip2, and 0.9% smaller than xz -9e. It is 5.1% and 5.7% larger than byte-shuffle with xz and with zstd. It also holds the order record and the Merkle commitment, which none of the others do.</p></div>
+      <div class="spec__row"><span class="spec__label">Ratio</span><p>Ratio is input bytes divided by output bytes, so higher is smaller and a value below 1 means the file grew. The engine itself prints output over input (a printed 0.8804 is a ratio of 1.136 here), so divide 1 by the printed figure to compare it with this page.</p></div>
+      <div class="spec__row"><span class="spec__label">Across Datasets</span><p>On ten 1M-element datasets SPCMP gave the smallest file on 2 (sorted ascending, 5.39&times;; clustered, 2.30&times;). On the other 8 a general or shuffle-based compressor was smaller. Worst cases: sawtooth, where SPCMP reaches 1,787&times; and shuffle + zstd reaches 3,857&times;; and wide-exponent data, where the SPCMP file is about 4.7% larger than the input (0.955&times;). Compression is a side effect of the format, not the reason to use it.</p></div>
+    </div>
+  </section>
+
+  <section id="chonk">
+    <div class="section-head reveal-text">
+      <h2>Chonk1: 4.29 billion floats</h2>
+      <p>4,290,000,000 float32 values drawn uniformly from -1,000,000 to +1,000,000 (17.16 GB), generated with numpy on a Google Colab VM: AMD EPYC 7B13, 24 vCPUs, 47 GB RAM, CPU only. Sorted, verified, restored.</p>
+    </div>
+    <div class="stat-strip stat-strip--5 reveal-image" data-showcase>
+      <div><b data-count="4290000000" data-dec="0">4,290,000,000</b><span>floats, 17.16 GB in</span></div>
+      <div><b>8 m 50.8 s</b><span>sort + compress + seal, wall</span></div>
+      <div><b>3 m 59.8 s</b><span>verify, 2 m 8.8 s of CPU</span></div>
+      <div><b>9 m 58.2 s</b><span>restore to the original</span></div>
+      <div><b>0 bytes</b><span>differ, <code>cmp</code> printed nothing</span></div>
+    </div>
+    <div class="spec reveal-text">
+      <div class="spec__row"><span class="spec__label">Result</span><p>The sealed file is 14,877,834,788 bytes, 1.153&times; smaller than the input. Verify returned <code>proof=v3 ordering=ok permutation=ok canonical=ok meta=ok root=ok</code> for n = 4,290,000,000. The restored file was byte-identical to the original. Single run, <code>--runs 1</code>.</p></div>
+      <div class="spec__row"><span class="spec__label">Limit</span><p>4,294,967,294 values (2^32 - 2) per file. One float over is rejected immediately with an error. File sizes not divisible by 4 bytes are rejected, not truncated.</p></div>
+      <div class="spec__row"><span class="spec__label">Not measured</span><p>After the restore I started gzip, bzip2 and xz on this file. The Colab session ended more than 40 minutes in and none produced a result I can report. There is no 4.29B comparison table, and I am not extrapolating one. Single run, one machine, one session.</p></div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="section-head reveal-text">
+      <h2>Ready to test it against your pipeline?</h2>
+    </div>
+    <div class="casefile__cta" style="margin-top:0;">
+      <a class="cta cta--main" href="pilot.html">Request Pilot Access</a>
+      <a class="cta" href="divergence.html">Divergence record</a>
+      <a class="cta" href="specs.html">All specs</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>&copy; 2026 Samayuktam. Solo-built.</span>
+  <div>
+    <a href="https://github.com/SwapnopamMitra" target="_blank" rel="noopener">GitHub</a>
+    <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:swapnopam@samayuktam.com">Email</a>
+  </div>
+</footer>
+
+</body>
+</html>

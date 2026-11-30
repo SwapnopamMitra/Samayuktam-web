@@ -106,7 +106,7 @@ function initTerminal() {
       for (let i = 0; i < seg.t.length; i++) {
         if (myRun !== runId) return;
         span.textContent += seg.t[i];
-        await sleep(seg.c === "term-dim" ? 4 : 9);
+        await sleep(line[0].t.startsWith("$ ") ? 14 : 2);
       }
     }
   }

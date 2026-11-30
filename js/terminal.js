@@ -15,12 +15,15 @@ window.TRACES = {
   spcmp: {
     title: "./spcmp",
     lines: [
-      [{ t: "$ ./spcmp sort floats.bin --runs 3", c: "" }],
-      [{ t: "License OK -- server check: ", c: "term-dim" }, { t: "PASS", c: "term-pass" }, { t: " | uses remaining: ", c: "term-dim" }, { t: "15", c: "term-ok" }],
-      [{ t: "sort best time: ", c: "term-dim" }, { t: "0.000453 s", c: "term-ok" }],
-      [{ t: "$ ./spcmp unsort floats.bin", c: "" }],
-      [{ t: "License OK -- server check: ", c: "term-dim" }, { t: "PASS", c: "term-pass" }, { t: " | uses remaining: ", c: "term-dim" }, { t: "13", c: "term-ok" }],
-      [{ t: "reconstructed: ", c: "term-dim" }, { t: "floats.unsorted.bin", c: "" }, { t: "  (byte-identical to input)", c: "term-dim" }]
+      [{ t: "$ ./spcmp sort floats_1bil.bin --verbose", c: "" }],
+      [{ t: "[SORT] slices=5 total=21.302s out=3496869204 bytes ", c: "term-dim" }, { t: "ratio=0.8742", c: "term-ok" }],
+      [{ t: "[SORT] Completed: file created: floats_1bil.sorted.pcmp", c: "term-dim" }],
+      [{ t: "real    0m26.597s", c: "term-dim" }],
+      [{ t: "$ ./spcmp unsort floats_1bil", c: "" }],
+      [{ t: "[UNSORT] Completed: file created: floats_1bil.unsorted.bin", c: "term-dim" }],
+      [{ t: "real    0m24.884s", c: "term-dim" }],
+      [{ t: "$ cmp floats_1bil.bin floats_1bil.unsorted.bin", c: "" }],
+      [{ t: "(no output: byte-identical)", c: "term-ok" }]
     ]
   }
 };

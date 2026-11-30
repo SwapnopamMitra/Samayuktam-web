@@ -27,7 +27,7 @@
       swap() { [vals[2], vals[9]] = [vals[9], vals[2]]; paint(); C[2].classList.add("bad"); C[9].classList.add("bad"); setSeal(false, "commitment does not match");
         say("rej", "<b>REJECTED.</b> The values are all still there, but two sit in the wrong places. The original order is part of what is committed."); },
       frame() { B[17].classList.add("flip"); C.forEach((c) => c.classList.add("ok")); setSeal(true, "decoded content identical");
-        say("pass", "<b>PASSES, and that is correct.</b> The bit changed inside the compression layer, the decoded data is byte-for-byte identical, so nothing the commitment covers has changed. 10 of the 38,440 flips in our test were this kind. Layer 2 is what catches it."); },
+        say("pass", "<b>PASSES, and that is correct.</b> The bit changed inside the compression layer, the decoded data is byte-for-byte identical, so nothing the commitment covers has changed. 23 of the 4,800 flips in the v3 test were this kind. Layer 2 is what catches it."); },
       forge() { vals[7] = 9.99; paint(); C[7].classList.add("forged"); B[3].classList.add("flip"); setSeal(true, "commitment matches (recomputed)");
         say("warn", "<b>PASSES, and that is the weakness.</b> Someone who can rewrite the file can also recompute the commitment stored inside it. Layer 1 detects corruption and edits that leave the commitment alone. It cannot authenticate who made the file. That is Layer 2&rsquo;s job."); },
     };
@@ -77,44 +77,6 @@
   }
 
   
-  function wall() {
-    const cv = $("#ig-wall"); if (!cv) return;
-    const COLS = 248, ROWS = 155, TOTAL = COLS * ROWS, HITS = 10, PX = 3;
-    cv.width = COLS * PX; cv.height = ROWS * PX;
-    const ctx = cv.getContext("2d");
-    let seed = 20261031; const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
-    const hit = new Set(); while (hit.size < HITS) hit.add(Math.floor(rnd() * TOTAL));
-    const tEl = $("#ig-tested"), rEl = $("#ig-rejected"), hEl = $("#ig-hits");
-    let raf = 0, running = false;
-    const draw = (i, final) => {
-      const x = (i % COLS) * PX, y = Math.floor(i / COLS) * PX;
-      if (hit.has(i)) { ctx.fillStyle = "#F2B04A"; ctx.fillRect(x - 1, y - 1, PX + 2, PX + 2); }
-      else { ctx.fillStyle = final ? "#2f5d43" : "#7fbf92"; ctx.fillRect(x, y, PX - 1, PX - 1); }
-    };
-    function paintAll() {
-      ctx.clearRect(0, 0, cv.width, cv.height);
-      for (let i = 0; i < TOTAL; i++) draw(i, true);
-      tEl.textContent = TOTAL.toLocaleString("en-US"); rEl.textContent = (TOTAL - HITS).toLocaleString("en-US"); hEl.textContent = HITS;
-    }
-    function play() {
-      if (running) return; cancelAnimationFrame(raf);
-      if (reduce) { paintAll(); return; }
-      running = true; ctx.clearRect(0, 0, cv.width, cv.height);
-      let done = 0, h = 0; const per = 520, t0 = performance.now(), dur = 3600;
-      const step = (now) => {
-        const target = Math.min(TOTAL, Math.floor(((now - t0) / dur) * TOTAL));
-        for (; done < target; done++) { draw(done, false); if (hit.has(done)) h++; }
-        tEl.textContent = done.toLocaleString("en-US"); rEl.textContent = (done - h).toLocaleString("en-US"); hEl.textContent = h;
-        if (done < TOTAL) raf = requestAnimationFrame(step);
-        else { running = false; paintAll(); }
-      };
-      raf = requestAnimationFrame(step);
-    }
-    $("#ig-replay").addEventListener("click", () => { running = false; play(); });
-    paintAll();
-    let fired = false;
-    new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting && !fired) { fired = true; play(); o.disconnect(); } }), { threshold: 0.35 }).observe(cv);
-  }
 
   function reveal() {
     const io = new IntersectionObserver((es) => es.forEach((e) => {
@@ -126,7 +88,7 @@
     $$(".ig-table tr").forEach((tr, i) => tr.style.setProperty("--r", i % 8));
   }
 
-  document.addEventListener("DOMContentLoaded", () => { demo1(); demo2(); wall(); reveal(); });
+  document.addEventListener("DOMContentLoaded", () => { demo1(); demo2(); reveal(); });
 })();
 (function () {
   "use strict";

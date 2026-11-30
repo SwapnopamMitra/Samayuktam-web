@@ -4,9 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journey -- Samayuktam</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/images/favicon-192.png">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/film.css">
 <link rel="stylesheet" href="css/festive.css">
+<link rel="stylesheet" href="css/nav.css">
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
@@ -15,22 +19,37 @@
 <script src="js/film.js" defer></script>
 <script src="js/story.js" defer></script>
 <script src="js/lightbox.js" defer></script>
+<script src="js/nav.js" defer></script>
 </head>
 <body>
 <div class="grain"></div>
 <div class="cursor-dot"></div>
 
-<nav class="site-nav">
-  <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home"><img src="assets/images/page_logo.png" alt="Samayuktam logo"><span class="serif" style="font-weight:600;">Samayuktam</span></a>
-  <div class="links">
-    <a href="index.html#proof">The Problem</a>
-    <a href="journey.html" class="active">Journey</a>
-    <a href="specs.html">Specs</a>
-    <a href="spcmp.html">SPCMP</a>
-    <a href="integrity.html">Integrity</a>
-    <a href="divergence.html">Divergence</a>
-    <a href="model-drift.html">Model Drift</a>
-    <a href="pilot.html">Pilot</a>
+<nav class="site-nav" id="site-nav" aria-label="Main">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
+  <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home">
+    <img src="assets/images/page_logo.png" alt="Samayuktam logo">
+    <span class="brand__rule" aria-hidden="true"></span>
+    <span class="serif" style="font-weight:600;">Samayuktam</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html#proof">The Problem</a></li>
+      <li><a class="nav-link" href="spcmp.html">SPCMP</a></li>
+      <li><a class="nav-link" href="specs.html#cagm">CAGM</a></li>
+      <li class="nav-item nav-item--mega">
+        <button class="nav-link nav-trigger is-current" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mega">Explore<svg class="nico nav-chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button>
+        <div class="mega" id="mega" role="region" aria-label="Explore Samayuktam">
+          <svg class="mega__waves" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 290 C 140 170, 290 360, 450 250 S 700 120, 800 180"/><path d="M0 301 C 140 184, 290 367, 450 261 S 700 136, 800 191"/><path d="M0 312 C 140 198, 290 374, 450 272 S 700 152, 800 202"/><path d="M0 323 C 140 212, 290 381, 450 283 S 700 168, 800 213"/><path d="M0 334 C 140 226, 290 388, 450 294 S 700 184, 800 224"/><path d="M0 345 C 140 240, 290 395, 450 305 S 700 200, 800 235"/><path d="M0 356 C 140 254, 290 402, 450 316 S 700 216, 800 246"/><path d="M0 367 C 140 268, 290 409, 450 327 S 700 232, 800 257"/><path d="M0 378 C 140 282, 290 416, 450 338 S 700 248, 800 268"/></svg>
+          <div class="mega__inner">
+            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>One obsession with determinism, followed through sorting, storage, and search.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html" aria-current="page"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>Why float32</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-validation.html#reports"><span>Tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li><a class="nav-link" href="pilot.html">Pilot</a></li>
+    </ul>
   </div>
 </nav>
 
@@ -38,12 +57,12 @@
   <section style="border-top:none;">
     <div class="section-head reveal-text">
       <h2>The Journey</h2>
-      <p>Five nodes. One obsession with determinism, followed through sorting, storage, and search.</p>
+      <p>Six nodes. One obsession with determinism, followed through sorting, storage, and search.</p>
     </div>
 
     <div class="timeline">
       <div class="t-node t-node--story reveal-text" id="sorting">
-        <span class="t-date">Nov 2025 &ndash; Jan 2026</span>
+        <span class="t-date">Nov 2025 to Jan 2026</span>
         <h3>The Sorting Obsession</h3>
 
         <ol class="milestones" aria-label="PCMP timeline">
@@ -73,7 +92,7 @@
       </div>
 
       <div class="t-node t-node--story reveal-text" id="cloud">
-        <span class="t-date">Mar 2026 &ndash; early Apr 2026</span>
+        <span class="t-date">Mar 2026 to early Apr 2026</span>
         <h3>The Zero-Trust Cloud</h3>
         <div class="story">
           <div class="story__text" data-type>
@@ -120,7 +139,7 @@
       </div>
 
       <div class="t-node t-node--story reveal-text" id="search">
-        <span class="t-date">Feb &ndash; Mar 2026</span>
+        <span class="t-date">Feb to Mar 2026</span>
         <h3>Deterministic Search</h3>
         <div class="story">
           <div class="story__text" data-type>
@@ -160,7 +179,7 @@
       </div>
 
       <div class="t-node t-node--story reveal-text" id="cagm">
-        <span class="t-date">Apr &ndash; May 2026</span>
+        <span class="t-date">Apr to May 2026</span>
         <h3>CAGM</h3>
         <div class="story">
           <div class="story__text" data-type>
@@ -194,8 +213,8 @@
         </div>
       </div>
 
-      <div class="t-node reveal-text" id="vendors" style="padding-bottom:0;">
-        <span class="t-date">mid Aug 2026 &ndash; early Sep 2026</span>
+      <div class="t-node reveal-text" id="vendors">
+        <span class="t-date">mid Aug 2026 to early Sep 2026</span>
         <h3>The Vendor Trail</h3>
         <div class="casefile">
           <div class="casefile__intro">
@@ -236,6 +255,34 @@
             <a class="cta" href="spcmp.html">SPCMP <span aria-hidden="true">&rarr;</span></a>
             <a class="cta" href="pilot.html">Request the Pilot <span aria-hidden="true">&rarr;</span></a>
           </div>
+        </div>
+      </div>
+
+      <div class="t-node t-node--story reveal-text" id="v3" style="padding-bottom:0;">
+        <span class="t-date">Nov 2026</span>
+        <h3>The Rewrite</h3>
+        <ol class="milestones" aria-label="Version 3 timeline">
+          <li><i class="diya" aria-hidden="true"></i><time>Nov 2026</time><span>Rewrite begins</span></li>
+          <li><i class="diya" aria-hidden="true"></i><time>Nov 28</time><span>256 checks, 0 failed</span></li>
+          <li><i class="diya" aria-hidden="true"></i><time>Nov 29</time><span>1B floats, byte-identical</span></li>
+        </ol>
+        <div class="story">
+          <div class="story__text" data-type>
+            <p>A year after the first version I threw the script away and wrote SPCMP again. The old one worked, and I knew exactly where it was soft.</p>
+            <p>Verifying a 250 million float file used to take about 30 seconds. The new verifier does 260 million in 2.3. The sort, the verifier and the signer are native C, statically linked, no Python.</p>
+            <p>The file format moved from version 1 to version 3. Keys and the permutation now live in blocks of 65,536 elements, and each block is hashed into the Merkle root with its position and its count. Old v1 files still verify.</p>
+            <p>Then I tried to break it. 256 checks, 0 failures.</p>
+            <p>Then I pointed it at the biggest file I could generate: 4.29 billion floats on a Colab box. Sort, verify, restore. <code>cmp</code> printed nothing, which is what identical looks like. A billion floats on my laptop: sealed in 26.6 seconds, restored in 24.9.</p>
+          </div>
+          <aside class="story__term terminal glass" aria-label="Recorded v3 verify run">
+            <div class="terminal-bar"><span class="terminal-title">verify &middot; 260M floats &middot; recorded</span></div>
+            <div class="terminal-body" data-type><div><span class="term-dim">$ </span>./verify u260.sorted.pcmp</div><div>[OK] n=260000000 proof=v3 ordering=ok permutation=ok canonical=ok meta=ok root=ok</div><div class="term-dim">real 0m2.256s</div></div>
+          </aside>
+        </div>
+        <div class="casefile__cta">
+          <a class="cta cta--main" href="spcmp.html#billion">See the billion-float run <span aria-hidden="true">&rarr;</span></a>
+          <a class="cta" href="spcmp.html#why">Why you need it <span aria-hidden="true">&rarr;</span></a>
+          <a class="cta" href="pilot.html">Request the Pilot <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </div>

@@ -4,12 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pilot -- Samayuktam</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/images/favicon-192.png">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/film.css">
 <link rel="stylesheet" href="css/festive.css">
 <link rel="stylesheet" href="css/divergence.css">
 <link rel="stylesheet" href="css/pages.css">
 <link rel="stylesheet" href="css/beam.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/fingerprint.css">
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
@@ -18,22 +23,38 @@
 <script src="js/film.js" defer></script>
 <script src="js/divergence.js" defer></script>
 <script src="js/beam.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="js/fingerprint.js" defer></script>
 </head>
 <body>
 <div class="grain"></div>
 <div class="cursor-dot"></div>
 
-<nav class="site-nav">
-  <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home"><img src="assets/images/page_logo.png" alt="Samayuktam logo"><span class="serif" style="font-weight:600;">Samayuktam</span></a>
-  <div class="links">
-    <a href="index.html#proof">The Problem</a>
-    <a href="journey.html">Journey</a>
-    <a href="specs.html">Specs</a>
-    <a href="spcmp.html">SPCMP</a>
-    <a href="integrity.html">Integrity</a>
-    <a href="divergence.html">Divergence</a>
-    <a href="model-drift.html">Model Drift</a>
-    <a href="pilot.html" class="active">Pilot</a>
+<nav class="site-nav" id="site-nav" aria-label="Main">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
+  <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home">
+    <img src="assets/images/page_logo.png" alt="Samayuktam logo">
+    <span class="brand__rule" aria-hidden="true"></span>
+    <span class="serif" style="font-weight:600;">Samayuktam</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html#proof">The Problem</a></li>
+      <li><a class="nav-link" href="spcmp.html">SPCMP</a></li>
+      <li><a class="nav-link" href="specs.html#cagm">CAGM</a></li>
+      <li class="nav-item nav-item--mega">
+        <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mega">Explore<svg class="nico nav-chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button>
+        <div class="mega" id="mega" role="region" aria-label="Explore Samayuktam">
+          <svg class="mega__waves" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 290 C 140 170, 290 360, 450 250 S 700 120, 800 180"/><path d="M0 301 C 140 184, 290 367, 450 261 S 700 136, 800 191"/><path d="M0 312 C 140 198, 290 374, 450 272 S 700 152, 800 202"/><path d="M0 323 C 140 212, 290 381, 450 283 S 700 168, 800 213"/><path d="M0 334 C 140 226, 290 388, 450 294 S 700 184, 800 224"/><path d="M0 345 C 140 240, 290 395, 450 305 S 700 200, 800 235"/><path d="M0 356 C 140 254, 290 402, 450 316 S 700 216, 800 246"/><path d="M0 367 C 140 268, 290 409, 450 327 S 700 232, 800 257"/><path d="M0 378 C 140 282, 290 416, 450 338 S 700 248, 800 268"/></svg>
+          <div class="mega__inner">
+            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>One obsession with determinism, followed through sorting, storage, and search.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>Why float32</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html" aria-current="page"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-validation.html#reports"><span>Tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li><a class="nav-link is-current" href="pilot.html">Pilot</a></li>
+    </ul>
   </div>
 </nav>
 
@@ -176,23 +197,61 @@
       <h2>3. How to Get Bound (The Handshake)</h2>
       <p>To request a pilot, you do not fill out a form. You email me the hardware fingerprint of the machine you intend to test.</p>
     </div>
-    <div class="terminal glass reveal-image">
-      <div class="terminal-bar"><span class="terminal-title">hardware fingerprint &middot; run all four</span></div>
-      <pre class="terminal-body"><span class="term-dim"># 01 &middot; Machine ID</span>
-<span class="term-cmd">cat /etc/machine-id</span>
-<span class="term-dim"># Persistent OS-level machine identifier.</span>
-
-<span class="term-dim"># 02 &middot; MAC address</span>
-<span class="term-cmd">ip link show | grep "link/ether" | awk '{print $2}' | head -1</span>
-<span class="term-dim"># Primary NIC hardware address.</span>
-
-<span class="term-dim"># 03 &middot; CPU model</span>
-<span class="term-cmd">grep "model name" /proc/cpuinfo | head -1 | cut -d: -f2 | xargs</span>
-<span class="term-dim"># CPU model name from /proc/cpuinfo.</span>
-
-<span class="term-dim"># 04 &middot; CPU physical ID</span>
-<span class="term-cmd">grep "physical id" /proc/cpuinfo | head -1 | cut -d: -f2 | xargs</span>
-<span class="term-dim"># Physical socket ID from /proc/cpuinfo.</span></pre>
+    <div class="fp">
+      <div class="fp__shell">
+        <span class="fp__spark fp__spark--a"></span><span class="fp__spark fp__spark--b"></span>
+        <div class="fp__head">
+          <div class="fp__logo"><svg viewBox="0 0 48 48" fill="none" stroke="#E2BE7C" stroke-width="1.6" stroke-linejoin="round"><path d="M24 4c1.500 10 8 18.500 20 20-12 1.500-18.500 10-20 20-1.500-10-8-18.500-20-20 12-1.500 18.500-10 20-20z"/></svg></div>
+          <div class="fp__title">Hardware Fingerprint</div>
+          <div class="fp__sep"></div>
+          <div class="fp__sub">Run all four to identify your machine</div>
+          <div class="fp__pill"><span class="fp__dot"></span>Deterministic &middot; Cross-Platform</div>
+        </div>
+        <div class="fp__grid">
+          <div class="fp-card" style="--i:0">
+            <div class="fp-card__icon"><svg viewBox="0 0 48 48" stroke="#E2BE7C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="28" height="28" rx="4"/><rect x="18" y="18" width="12" height="12" rx="1.500"/><path d="M16 10V5M24 10V5M32 10V5M16 43v-5M24 43v-5M32 43v-5M10 16H5M10 24H5M10 32H5M43 16h-5M43 24h-5M43 32h-5"/></svg></div>
+            <div class="fp-card__main">
+              <div class="fp-card__top"><span class="fp-card__num">01</span><div><div class="fp-card__name">Machine ID</div><div class="fp-card__role">Persistent OS-level identifier</div></div></div>
+              <div class="fp-cmd"><span class="fp-cmd__p">$</span><code>cat /etc/machine-id</code><button class="fp-copy" type="button" aria-label="Copy command 01"><svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.500 4h-7A2.500 2.500 0 0 0 4 6.500v7A2.500 2.500 0 0 0 6.500 16H8"/></svg><svg class="ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></div>
+              <div class="fp-card__note"><i></i><span>Persists across reboots and sessions.</span></div>
+            </div>
+          </div>
+          <div class="fp-card" style="--i:1">
+            <div class="fp-card__icon"><svg viewBox="0 0 48 48" stroke="#E2BE7C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10h30v20h-7v8H16v-8H9z"/><path d="M16 16v7M21 16v7M26 16v7M31 16v7"/></svg></div>
+            <div class="fp-card__main">
+              <div class="fp-card__top"><span class="fp-card__num">02</span><div><div class="fp-card__name">MAC Address</div><div class="fp-card__role">Primary network interface</div></div></div>
+              <div class="fp-cmd"><span class="fp-cmd__p">$</span><code>ip link show | grep "link/ether" | awk '{print $2}' | head -1</code><button class="fp-copy" type="button" aria-label="Copy command 02"><svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.500 4h-7A2.500 2.500 0 0 0 4 6.500v7A2.500 2.500 0 0 0 6.500 16H8"/></svg><svg class="ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></div>
+              <div class="fp-card__note"><i></i><span>Identifies your primary NIC.</span></div>
+            </div>
+          </div>
+          <div class="fp-card" style="--i:2">
+            <div class="fp-card__icon"><svg viewBox="0 0 48 48" stroke="#E2BE7C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="28" height="28" rx="4"/><text x="24" y="28" text-anchor="middle" font-size="9" font-family="monospace" fill="#E2BE7C" stroke="none" font-weight="700">CPU</text><path d="M16 10V5M24 10V5M32 10V5M16 43v-5M24 43v-5M32 43v-5M10 16H5M10 24H5M10 32H5M43 16h-5M43 24h-5M43 32h-5"/></svg></div>
+            <div class="fp-card__main">
+              <div class="fp-card__top"><span class="fp-card__num">03</span><div><div class="fp-card__name">CPU Model</div><div class="fp-card__role">Processor model details</div></div></div>
+              <div class="fp-cmd"><span class="fp-cmd__p">$</span><code>grep "model name" /proc/cpuinfo | head -1 | cut -d: -f2 | xargs</code><button class="fp-copy" type="button" aria-label="Copy command 03"><svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.500 4h-7A2.500 2.500 0 0 0 4 6.500v7A2.500 2.500 0 0 0 6.500 16H8"/></svg><svg class="ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></div>
+              <div class="fp-card__note"><i></i><span>Shows your CPU model.</span></div>
+            </div>
+          </div>
+          <div class="fp-card" style="--i:3">
+            <div class="fp-card__icon"><svg viewBox="0 0 48 48" stroke="#E2BE7C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7l17 9-17 9-17-9z"/><path d="M7 24l17 9 17-9"/><path d="M7 32l17 9 17-9"/></svg></div>
+            <div class="fp-card__main">
+              <div class="fp-card__top"><span class="fp-card__num">04</span><div><div class="fp-card__name">CPU Physical ID</div><div class="fp-card__role">Physical socket ID</div></div></div>
+              <div class="fp-cmd"><span class="fp-cmd__p">$</span><code>grep "physical id" /proc/cpuinfo | head -1 | cut -d: -f2 | xargs</code><button class="fp-copy" type="button" aria-label="Copy command 04"><svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.500 4h-7A2.500 2.500 0 0 0 4 6.500v7A2.500 2.500 0 0 0 6.500 16H8"/></svg><svg class="ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></div>
+              <div class="fp-card__note"><i></i><span>Identifies the physical processor socket.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="fp__foot">
+          <svg class="fp__shield" viewBox="0 0 40 44" fill="none" stroke="#E2BE7C" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 3l15 6v11c0 10-6.500 18-15 21C11.500 38 5 30 5 20V9z"/><path d="M13 21.500l5 5 9-10"/></svg>
+          <div class="fp__foot-div"></div>
+          <div>
+            <div class="fp__foot-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>4-Factor Hardware Fingerprint</div>
+            <div class="fp__foot-s">A unique combination of system identifiers for enhanced verification.</div>
+          </div>
+          <div class="fp__stripes"><b style="--k:0"></b><b style="--k:1"></b><b style="--k:2"></b><b style="--k:3"></b><b style="--k:4"></b></div>
+          <button class="fp__all" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.500 4h-7A2.500 2.500 0 0 0 4 6.500v7A2.500 2.500 0 0 0 6.500 16H8"/></svg><span>Copy all four</span></button>
+        </div>
+      </div>
     </div>
     <div class="pilot-why reveal-text">
       <h3 class="pilot-why__title">Why these four values?</h3>
@@ -233,6 +292,7 @@
     <ul class="spec__list reveal-text">
       <li><b>Linux Only:</b> Requires a live internet connection on every run.</li>
       <li>Evaluation is under mutual NDA. The core method and internal constants remain sealed.</li>
+      <li>The tools are statically linked native Linux binaries, format v3 by default; v1 files still verify.</li>
     </ul>
   </section>
 
@@ -246,22 +306,22 @@
       <pre class="terminal-body"><span class="term-dim"># Public key</span>
 <span class="term-cmd">cat &gt; spcmp-release-public.pem &lt;&lt;'EOF'
 -----BEGIN PUBLIC KEY-----
-MCowBQYDK2VwAyEAUl1lqlSt3GlOLow+ZZDRNPneJs3nZlAqCAn+vXDUVCs=
+MCowBQYDK2VwAyEA2AQV37KbP3Amim1Z+Zo0cPl5651ibfej1tL/BFUAGRU=
 -----END PUBLIC KEY-----
 EOF</span>
 
 <span class="term-dim"># Signature (base64, 64 bytes when decoded)</span>
-<span class="term-cmd">echo '68tvTcbTLCuBourc4BZmytt9lKO8DqijAa1nyGBZNF7DwE6CRyb511dwd4rRVKVlwo9wiAQ19aNlHbdf+pdSBg==' | base64 -d &gt; SHA256SUMS.sig</span>
+<span class="term-cmd">echo 'Qc9zD904dKVtV82ZanXjNNT+Oug2xztH4fN4l1a1ehIlkRhBhB+98vbyeF7/6xHMh9NuKhi4rb/+xXLXGoYMBw==' | base64 -d &gt; SHA256SUMS.sig</span>
 
 <span class="term-dim"># Checksum list</span>
 <span class="term-cmd">cat &gt; SHA256SUMS &lt;&lt;'EOF'
-87d9bae298650ceb409b22a2f2063b9bd69508fa2ca38746cfd91cb760ff18cc  pcmp_sign
-8b1599160b2c2c8b56122895f3a53a43b93f7751c0f3dd30312aaaf19fc73fe6  verify
-57fb454f8f5b54034c8f2a13e65aa1b51d25356ea44fa26f4ff37b132057ddf9  verify_v2
+56ac91f7bb300203636831d288a40da7944b3b93fcf178b65e0a6affa614de38  pcmp_sign
+dbaf1b02f2731594d5eabc2de7fa6cd96ebcd5726811033f4999e38f1a3089c7  verify
+1c0c09b1773c5d126043b98abdba5636fd4de51a53e443494917c7535ee47b50  verify_v2
 EOF</span></pre>
     </div>
     <p class="reveal-text" style="color:var(--text-dim); font-size:14px; line-height:1.7; margin:16px 0 8px;">Release signing key fingerprint (SHA-256 of the DER public key):</p>
-    <p class="reveal-text" style="margin:0 0 18px;"><code style="word-break:break-all; color:var(--gold-bright);">0ca0ac5ba910e91b396b7c1285e9535d458746b49eecd705fad820a172c7c274</code></p>
+    <p class="reveal-text" style="margin:0 0 18px;"><code style="word-break:break-all; color:var(--gold-bright);">53fbd7b60dcca7682070afb16cd0982a0806ba33ece53c1131372b3b98710da6</code></p>
     <div class="terminal glass reveal-image">
       <div class="terminal-bar"><span class="terminal-title">verify the release</span></div>
       <pre class="terminal-body"><span class="term-dim"># 1. Check the public key fingerprint</span>
@@ -276,6 +336,7 @@ EOF</span></pre>
 <span class="term-cmd">sha256sum -c SHA256SUMS</span></pre>
     </div>
     <p class="test-note reveal-text" style="margin-top:14px;"><b>Note:</b> Run steps 1 and 2 on any machine with OpenSSL 3.x, then run step 3 on the machine where the binaries will run. Compare the fingerprint with the one in the email that delivered your files, because files and checksums that arrive together can be replaced together. These values belong to the current release and change when the binaries are rebuilt.</p>
+    <p class="test-note reveal-text"><b>Release key changed:</b> this key replaces the previous one. Compare the fingerprint above with the one in your delivery email.</p>
   </section>
 
   <section id="cta">
