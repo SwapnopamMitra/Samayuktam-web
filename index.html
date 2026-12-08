@@ -3,34 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Samayuktam -- Deterministic Compute</title>
+<title>Samayuktam -- Data You Can Prove</title>
+<meta name="description" content="SPCMP packages data with a Merkle commitment and an optional signed manifest, so anyone can check it is authentic, untouched and correctly ordered. CAGM adds a proof of how a model was trained.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/images/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/images/favicon-192.png">
 <link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/film.css">
 <link rel="stylesheet" href="css/festive.css">
-<link rel="stylesheet" href="css/divergence.css">
-<link rel="stylesheet" href="css/pages.css">
 <link rel="stylesheet" href="css/beam.css">
 <link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/aurum.css">
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="js/terminal.js" defer></script>
 <script src="js/main.js" defer></script>
-<script src="js/film.js" defer></script>
-<script src="js/lightbox.js" defer></script>
-<script src="js/divergence.js" defer></script>
 <script src="js/beam.js" defer></script>
 <script src="js/nav.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/sand.js" defer></script>
+<script src="js/aurum.js" defer></script>
 </head>
-<body>
+<body class="home-page">
 <div class="grain"></div>
 <div class="cursor-dot"></div>
 
-<nav class="site-nav" id="site-nav" aria-label="Main">
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
+  <nav class="site-nav" id="site-nav" aria-label="Main">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></defs></svg>
   <a class="brand" href="index.html" aria-label="Samayuktam - back to home page" title="Back to home">
     <img src="assets/images/page_logo.png" alt="Samayuktam logo">
     <span class="brand__rule" aria-hidden="true"></span>
@@ -47,8 +47,8 @@
         <div class="mega" id="mega" role="region" aria-label="Explore Samayuktam">
           <svg class="mega__waves" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 290 C 140 170, 290 360, 450 250 S 700 120, 800 180"/><path d="M0 301 C 140 184, 290 367, 450 261 S 700 136, 800 191"/><path d="M0 312 C 140 198, 290 374, 450 272 S 700 152, 800 202"/><path d="M0 323 C 140 212, 290 381, 450 283 S 700 168, 800 213"/><path d="M0 334 C 140 226, 290 388, 450 294 S 700 184, 800 224"/><path d="M0 345 C 140 240, 290 395, 450 305 S 700 200, 800 235"/><path d="M0 356 C 140 254, 290 402, 450 316 S 700 216, 800 246"/><path d="M0 367 C 140 268, 290 409, 450 327 S 700 232, 800 257"/><path d="M0 378 C 140 282, 290 416, 450 338 S 700 248, 800 268"/></svg>
           <div class="mega__inner">
-            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>One obsession with determinism, followed through sorting, storage, and search.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>Why float32</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-validation.html#reports"><span>Tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
+            <div class="mega__promo"><svg class="mega__orb" viewBox="0 0 150 120" aria-hidden="true"><defs><linearGradient id="orb-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddbb7a"/><stop offset="1" stop-color="#C5A059" stop-opacity=".25"/></linearGradient></defs><g transform="rotate(-24 75 60)"><g class="orb__g orb__r1"><ellipse class="orb__ring" cx="75" cy="60" rx="64" ry="21"/><circle cx="139" cy="60" r="2.2" fill="#ddbb7a"/></g></g><g transform="rotate(32 75 60)"><g class="orb__g orb__r2"><ellipse class="orb__ring" cx="75" cy="60" rx="58" ry="26"/><circle cx="17" cy="60" r="1.8" fill="#C5A059"/></g></g><g transform="rotate(-70 75 60)"><g class="orb__g orb__r3"><ellipse class="orb__ring" cx="75" cy="60" rx="50" ry="17"/><circle cx="125" cy="60" r="1.6" fill="#ddbb7a"/></g></g><circle class="orb__core" cx="75" cy="60" r="4.2"/></svg><h2>Explore Samayuktam</h2><p>Data you can prove, not just trust: the packaging, the tests and the story behind them.</p><a class="mega__cta" href="journey.html">Learn more<svg class="nico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+            <div class="mega__col" style="--i:1"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-1"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span class="mega__name">Foundations</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-1"><li><a class="mega__link" href="index.html#proof"><span>The Problem</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="journey.html"><span>Journey</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:2"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-2"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span class="mega__name">Architecture</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-2"><li><a class="mega__link" href="specs.html"><span>Specs</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html"><span>SPCMP</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="specs.html#cagm"><span>CAGM</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp.html#why-float32"><span>What data fits</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:3"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-3"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg><span class="mega__name">Methodology</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-3"><li><a class="mega__link" href="spcmp.html#commands"><span>Commands</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-compression.html"><span>Compression</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="spcmp-speed.html"><span>Speed</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:4"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-4"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="mega__name">Verifications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-4"><li><a class="mega__link" href="integrity.html"><span>Integrity</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="divergence.html"><span>Divergence</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="model-drift.html"><span>Model Drift</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:5"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-5"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg><span class="mega__name">Applications</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-5"><li><a class="mega__link" href="pilot.html"><span>Pilot</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="pilot.html#tiers"><span>Pilot tiers</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div><div class="mega__col" style="--i:6"><h3 class="mega__title"><button class="mega__acc" type="button" aria-expanded="false" aria-controls="mc-6"><svg class="nico mega__ico" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg><span class="mega__name">Reports</span><svg class="nico mega__chev" aria-hidden="true" focusable="false"><use href="#i-chev-d"/></svg></button></h3><ul id="mc-6"><li><a class="mega__link" href="spcmp-validation.html#reports"><span>All tests &amp; reports</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report-summary.html"><span>Executive summary</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report-round1.html"><span>Round 1: cross-machine</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report-round2.html"><span>Round 2: stress test</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li><li><a class="mega__link" href="report.html"><span>Break-It report</span><svg class="nico" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a></li></ul></div>
           </div>
         </div>
       </li>
@@ -57,12 +57,104 @@
   </div>
 </nav>
 
-<main>
-  <section class="hero" style="border-top:none; padding-top:72px;">
-    <div>
-      <h1><span class="word">Deterministic</span> <span class="word">compute</span> <span class="word">across</span> <span class="word">heterogeneous</span> <span class="word">execution</span> <span class="word">paths.</span></h1>
-      <p class="lede">Your float32 data gets compressed. SPCMP also gives it a canonical form, a reversible record, and a Merkle commitment.</p>
+<main class="home">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <symbol id="h-checks" viewBox="0 0 24 24"><path d="M3 6.5l2 2 3.5-3.5"/><path d="M12 6.5h9"/><path d="M3 12.5l2 2 3.5-3.5"/><path d="M12 12.5h9"/><path d="M3 18.5l2 2 3.5-3.5"/><path d="M12 18.5h9"/></symbol>
+    <symbol id="h-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></symbol>
+    <symbol id="h-nodes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="5" r="1.8"/><circle cx="19.5" cy="5" r="1.8"/><circle cx="4.5" cy="19" r="1.8"/><circle cx="19.5" cy="19" r="1.8"/><path d="M6 6.2l4.2 4.2M18 6.2l-4.2 4.2M6 17.8l4.2-4.2M18 17.8l-4.2-4.2"/></symbol>
+    <symbol id="h-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.6 12.3 3 3 5.8-6.2"/></symbol>
+    <symbol id="h-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></symbol>
+    <symbol id="h-dl" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10.5 5 5 5-5"/><path d="M4 20h16"/></symbol>
+    <symbol id="h-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/></symbol>
+  </defs></svg>
+
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span class="eyebrow__gem" aria-hidden="true"></span>Data integrity<span class="eyebrow__line eyebrow__line--r" aria-hidden="true"></span></p>
+      <h1><span class="word">Data</span> <span class="word">you</span> <span class="word">can</span> <span class="word hl">prove,</span> <span class="word">not</span> <span class="word">just</span> <span class="word">trust.</span></h1>
+      <p class="lede">SPCMP packages data with a Merkle commitment and an optional signed manifest, so anyone can check that it is authentic, untouched and correctly ordered, without trusting the sender. The original comes back byte for byte.</p>
       <div class="cta-row">
+        <a href="report-round2.html#in-brief" class="btn btn-solid"><svg class="btn__ico" aria-hidden="true" focusable="false"><use href="#h-play"/></svg>See the evidence &rarr;</a>
+        <a href="pilot.html" class="btn"><svg class="btn__ico btn__ico--stroke" aria-hidden="true" focusable="false"><use href="#h-dl"/></svg>Request the pilot &rarr;</a>
+      </div>
+      <p class="test-note">
+        <svg class="test-note__ico" aria-hidden="true" focusable="false"><use href="#h-check"/></svg>
+        <span><b>Scope:</b> every result on this site is self-run by me, on synthetic data and shared cloud machines. It is not an independent third-party audit. Every case is seeded, so anyone can rerun it and compare.</span>
+      </p>
+    </div>
+    <div class="portrait">
+      <span class="portrait__glow" aria-hidden="true"></span>
+      <span class="portrait__gem portrait__gem--a" aria-hidden="true"></span>
+      <span class="portrait__gem portrait__gem--b" aria-hidden="true"></span>
+      <span class="portrait__gem portrait__gem--c" aria-hidden="true"></span>
+      <div class="portrait__img"><img src="assets/images/Me/Swapnopam_Mitra.png" alt="Swapnopam Mitra"></div>
+    </div>
+  </section>
+
+  <section class="proofbar-wrap" aria-label="Results at a glance">
+    <ul class="proofbar">
+      <li><a href="report-round2.html#in-brief">
+        <svg class="nico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg>
+        <span class="proofbar__v">4,999</span>
+        <span class="proofbar__l">files I tampered with or forged</span>
+        <span class="proofbar__s">All rejected except one whitespace-only edit</span>
+      </a></li>
+      <li><a href="spcmp-validation.html#reports">
+        <svg class="nico" aria-hidden="true" focusable="false"><use href="#h-checks"/></svg>
+        <span class="proofbar__v">256</span>
+        <span class="proofbar__l">break-it checks</span>
+        <span class="proofbar__s">0 failed, 0 warnings</span>
+      </a></li>
+      <li><a href="report-round2.html#workload-zoo">
+        <svg class="nico" aria-hidden="true" focusable="false"><use href="#h-layers"/></svg>
+        <span class="proofbar__v">24 of 24</span>
+        <span class="proofbar__l">kinds of data restored exactly</span>
+        <span class="proofbar__s">Text, DNA codes, finance, sensors, AI embeddings</span>
+      </a></li>
+      <li><a href="model-drift.html#fix">
+        <svg class="nico" aria-hidden="true" focusable="false"><use href="#h-nodes"/></svg>
+        <span class="proofbar__v">4</span>
+        <span class="proofbar__l">machines, one proof hash</span>
+        <span class="proofbar__s">CAGM on CPU, GPU and TPU</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="findings" id="findings">
+    <div class="findings__head reveal-text">
+      <h2>Two findings, two pages</h2>
+      <p>Dive into the results, the method and the limits behind each one.</p>
+      <a class="btn" href="journey.html">Read the journey &rarr;</a>
+    </div>
+    <article class="finding glass reveal-image">
+      <span class="finding__tag">SPCMP</span>
+      <h3>Data Packaging &amp; Integrity</h3>
+      <p>Data is sorted, compressed and sealed in one pass. A changed value, a swapped position or a cut-short file fails verification instead of passing quietly.</p>
+      <p>One billion values sealed in 26.6 s and restored byte for byte in 24.9 s, on a laptop. It does not beat every compressor; the page shows where it loses.</p>
+      <div class="finding__links">
+        <a class="btn btn-solid" href="spcmp.html">SPCMP specs and verification &rarr;</a>
+        <a class="finding__more" href="integrity.html">Three layers of integrity</a>
+        <a class="finding__more" href="spcmp.html#why">Why you need it</a>
+      </div>
+    </article>
+    <article class="finding glass reveal-image">
+      <span class="finding__tag">CAGM</span>
+      <h3>Auditable ML Training</h3>
+      <p>A fixed-point integer classifier with no floating-point math in the training loop. It emits a 64-character SHA-256 proof of the whole training trajectory, so how a model was trained can be checked, not just claimed.</p>
+      <p>Run on four machines across CPU, GPU and TPU, it returned one proof hash. A standard PyTorch run gave four different weight hashes in four environments.</p>
+      <div class="finding__links">
+        <a class="btn btn-solid" href="specs.html#cagm">CAGM specs &rarr;</a>
+        <a class="finding__more" href="model-drift.html#fix">Across four environments</a>
+        <a class="finding__more" href="journey.html#cagm">Why I built it</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="problem" id="proof">
+    <div class="problem__head reveal-text">
+      <h2>The problem</h2>
+      <p>Checking data across machines only works if the same computation gives the same bits, and it often does not. IEEE 754 does not guarantee bit-identical results across platforms, and <a href="https://docs.nvidia.com/cuda/floating-point/index.html" target="_blank" rel="noopener">NVIDIA&rsquo;s own CUDA documentation</a> says so.</p>
+      <div class="problem__cta">
         <a href="https://github.com/SwapnopamMitra/float-divergence-script" target="_blank" rel="noopener" class="btn btn-solid btn-run"><span class="ico" aria-hidden="true">&#9654;</span>Run the Divergence Script</a>
         <a href="assets/test_scripts/prove_divergence.py" download="prove_divergence.py" class="btn btn-dl"><span class="ico" aria-hidden="true">&#8595;</span>Download the script</a>
       </div>
@@ -70,55 +162,36 @@
         <span class="prompt">$</span><code>python3 prove_divergence.py</code>
         <button type="button" data-copy="python3 prove_divergence.py">Copy</button>
       </div>
-      <p class="test-note">
-        <b>Note:</b> <code>prove_divergence.py</code> is a broad environment test. If your two machines return a hash I&rsquo;ve already published, they behaved identically on this test, which does not prove identical hardware. If they return a unique hex value, that is new data. For path-dependent divergence on GPUs (FMA, fast-math, atomic scheduling), see the <a href="https://github.com/SwapnopamMitra/gpu-float32-divergence" target="_blank" rel="noopener">GPU harness</a>.
+      <a class="problem__rec" href="divergence.html">The divergence record &rarr;</a>
+    </div>
+    <div class="problem__body reveal-text">
+      <ol class="evidence">
+        <li>
+          <h3>One script, five environments, three answers</h3>
+          <p>An Intel Xeon and an AMD EPYC agree; two Intel Xeons do not. The CPU vendor does not predict the result.</p>
+          <a href="divergence.html#reproduce">Run it yourself &rarr;</a>
+        </li>
+        <li>
+          <h3>Same source, different build, different bits</h3>
+          <p>On the same GPU, changing a compiler flag changes the output, and atomic reduction gave 10 unique hashes in 10 runs on a Tesla T4. These are documented behaviors, not a defect in either GPU. A CPU result published earlier from this harness was retracted on November 2, 2026 after I found a fault in it.</p>
+          <a href="https://github.com/SwapnopamMitra/gpu-float32-divergence" target="_blank" rel="noopener">GPU harness and correction notice &rarr;</a>
+        </li>
+        <li>
+          <h3>Same seed, same loss, different weights</h3>
+          <p>One small PyTorch run gave an identical final loss in four environments and four different weight SHA-256 hashes.</p>
+          <a href="model-drift.html">Model drift &rarr;</a>
+        </li>
+      </ol>
+      <p class="test-note test-note--flat">
+        <svg class="test-note__ico" aria-hidden="true" focusable="false"><use href="#h-info"/></svg>
+        <span><b>Note:</b> <code>prove_divergence.py</code> is a broad environment test. If your two machines return a hash I&rsquo;ve already published, they behaved identically on this test, which does not prove identical hardware. If they return a unique hex value, that is new data. For path-dependent divergence on GPUs (FMA, fast-math, atomic scheduling), see the <a href="https://github.com/SwapnopamMitra/gpu-float32-divergence" target="_blank" rel="noopener">GPU harness</a>.</span>
       </p>
-      <div class="hero-sub">
-        <a href="specs.html">Read the Specs &rarr;</a>
-        <a href="pilot.html">Request Pilot &rarr;</a>
-      </div>
-    </div>
-    <div class="portrait">
-      <img src="assets/images/Me/Swapnopam_Mitra.png" alt="Swapnopam Mitra">
+      <p class="vendor">When I filed the divergence finding with the hardware vendors, NVIDIA replied that the differences come from different execution paths, such as FMA versus non-FMA and fast versus accurate math, and are expected rather than an SDK defect. The problem spans silicon, compilers and math libraries, so no single vendor controls it. That is the opening for a vendor-neutral canonicalization layer. <a href="journey.html#vendors">The vendor trail &rarr;</a></p>
     </div>
   </section>
 
-  <section id="briefs">
-    <div class="section-head reveal-text">
-      <h2>Two findings, two pages</h2>
-    </div>
-    <div class="brief-grid reveal-image">
-      <article class="brief glass">
-        <div class="brief__tag">SPCMP</div>
-        <h3 class="serif">Float32 Container &amp; Canonicalization</h3>
-        <p>One billion float32 values sealed in 26.6 s and restored byte for byte in 24.9 s, on a laptop. Smaller than zstd -19 on random floats, and every layer checkable.</p>
-        <p>A reversible float32 container with a canonical form, a deterministic total order and a Merkle commitment. It does not beat every compressor; the page shows where it loses.</p>
-        <div class="brief__links"><a class="btn btn-solid" href="spcmp.html">SPCMP specs and verification &rarr;</a><a class="btn" href="integrity.html">Three layers of integrity</a><a class="btn" href="spcmp.html#why">Why you need it</a></div>
-      </article>
-      <article class="brief glass">
-        <div class="brief__tag">Float divergence &middot; GPU harness</div>
-        <h3 class="serif">The Divergence Record</h3>
-        <p>IEEE 754 does not guarantee bit-identical results across platforms, and <a href="https://docs.nvidia.com/cuda/floating-point/index.html" target="_blank" rel="noopener" style="color:var(--gold);">NVIDIA&rsquo;s own CUDA documentation</a> says so. The records below show what that looks like in practice.</p>
-        <p>One script, five environments, three answers. A GPU harness shows the same effect from compiler flags and thread scheduling.</p>
-        <div class="brief__links"><a class="btn btn-solid" href="divergence.html">Divergence record &rarr;</a><a class="btn" href="https://github.com/SwapnopamMitra/gpu-float32-divergence" target="_blank" rel="noopener">GPU harness</a></div>
-      </article>
-    </div>
-  </section>
-
-  <section id="proof">
-    <div class="section-head reveal-text">
-      <h2>The Proof</h2>
-      <p>IEEE 754 does not guarantee bit-identical results across platforms, and <a href="https://docs.nvidia.com/cuda/floating-point/index.html" target="_blank" rel="noopener" style="color:var(--gold);">NVIDIA&rsquo;s own CUDA documentation</a> says so. The records below show what that looks like in practice.</p>
-    </div>
-
-    <div class="repro-cta reveal-text">
-      <a href="divergence.html#gpu" class="btn btn-solid">The full record &rarr;</a>
-      <a href="divergence.html#reproduce" class="btn">Run it yourself &rarr;</a>
-    </div>
-  </section>
-
-    <section>
-    <div class="section-head reveal-text">
+  <section class="runs" id="runs">
+    <div class="runs__head reveal-text">
       <h2>How it runs</h2>
       <p>Two binaries. Four commands between them. Every run checks in against the license server before it does anything.</p>
     </div>
@@ -132,7 +205,18 @@
       </div>
       <pre class="terminal-body" id="terminal-body"></pre>
     </div>
-    <p class="bench-note reveal-text" style="margin-top:14px;">SPCMP tab: the one-billion-float run from the <a href="spcmp.html#billion" style="color:var(--gold);">SPCMP page</a>, one run per command, default run count (1). Intel Core i5-12450HX, 12 threads, 16 GB RAM, WSL2, every other application closed, Windows-mounted disk. The printed <code>ratio=0.8742</code> is output over input, so the file is 1.144&times; smaller.</p>
+    <p class="runs__note reveal-text">SPCMP tab: the one-billion-float run from the <a href="spcmp.html#billion">SPCMP page</a>, one run per command, default run count (1). Intel Core i5-12450HX, 12 threads, 16 GB RAM, WSL2, every other application closed, Windows-mounted disk. The printed <code>ratio=0.8742</code> is output over input, so the file is 1.144&times; smaller.</p>
+  </section>
+
+  <section class="closer" id="pilot">
+    <div class="closer__panel reveal-text">
+      <h2>Test it on your own hardware</h2>
+      <p>The pilot is a hardware-bound binary for technical evaluation. Read the specs first, run the scripts, then tell me what you saw.</p>
+      <div class="closer__cta">
+        <a class="btn btn-solid" href="pilot.html">Request the pilot &rarr;</a>
+        <a class="btn" href="specs.html">Read the specs &rarr;</a>
+      </div>
+    </div>
   </section>
 </main>
 
